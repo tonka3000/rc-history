@@ -1,0 +1,6002 @@
+[
+  {
+    "name": "linear",
+    "created_at": 1658413349,
+    "updated_at": 1797576369,
+    "download_count": 461388
+  },
+  {
+    "name": "spotify-player",
+    "created_at": 1638824391,
+    "updated_at": 1797402751,
+    "download_count": 552711
+  },
+  {
+    "name": "translate",
+    "created_at": 1635337316,
+    "updated_at": 1795211842,
+    "download_count": 556715
+  },
+  {
+    "name": "visual-studio-code",
+    "created_at": 1634068715,
+    "updated_at": 1797872315,
+    "download_count": 467529
+  },
+  {
+    "name": "slack",
+    "created_at": 1648384600,
+    "updated_at": 1797528208,
+    "download_count": 382922
+  },
+  {
+    "name": "1password",
+    "created_at": 1635150518,
+    "updated_at": 1797739100,
+    "download_count": 288196
+  },
+  {
+    "name": "notion",
+    "created_at": 1636466382,
+    "updated_at": 1796962847,
+    "download_count": 313874
+  },
+  {
+    "name": "brew",
+    "created_at": 1635240034,
+    "updated_at": 1797957293,
+    "download_count": 327649
+  },
+  {
+    "name": "github",
+    "created_at": 1668614317,
+    "updated_at": 1797738904,
+    "download_count": 235127
+  },
+  {
+    "name": "coffee",
+    "created_at": 1634758443,
+    "updated_at": 1797938122,
+    "download_count": 174284
+  },
+  {
+    "name": "arc",
+    "created_at": 1662998176,
+    "updated_at": 1797523383,
+    "download_count": 275036
+  },
+  {
+    "name": "chatgpt",
+    "created_at": 1679918448,
+    "updated_at": 1797311828,
+    "download_count": 281682
+  },
+  {
+    "name": "obsidian",
+    "created_at": 1639488242,
+    "updated_at": 1797941894,
+    "download_count": 196221
+  },
+  {
+    "name": "speedtest",
+    "created_at": 1636704841,
+    "updated_at": 1797538675,
+    "download_count": 204544
+  },
+  {
+    "name": "zoom",
+    "created_at": 1659607014,
+    "updated_at": 1797525786,
+    "download_count": 130538
+  },
+  {
+    "name": "warp",
+    "created_at": 1678822360,
+    "updated_at": 1797525714,
+    "download_count": 131535
+  },
+  {
+    "name": "google-search",
+    "created_at": 1642019974,
+    "updated_at": 1797227569,
+    "download_count": 165931
+  },
+  {
+    "name": "video-downloader",
+    "created_at": 1686675818,
+    "updated_at": 1797961784,
+    "download_count": 149856
+  },
+  {
+    "name": "raycast-system-monitor",
+    "created_at": 1643710528,
+    "updated_at": 1797127242,
+    "download_count": 133797
+  },
+  {
+    "name": "apple-notes",
+    "created_at": 1642421002,
+    "updated_at": 1796661423,
+    "download_count": 169767
+  },
+  {
+    "name": "apple-reminders",
+    "created_at": 1690897074,
+    "updated_at": 1797577643,
+    "download_count": 134479
+  },
+  {
+    "name": "gif-search",
+    "created_at": 1646852244,
+    "updated_at": 1797129431,
+    "download_count": 120017
+  },
+  {
+    "name": "todoist",
+    "created_at": 1634633882,
+    "updated_at": 1797833131,
+    "download_count": 107361
+  },
+  {
+    "name": "json-format",
+    "created_at": 1639156736,
+    "updated_at": 1796904176,
+    "download_count": 112564
+  },
+  {
+    "name": "timers",
+    "created_at": 1653111936,
+    "updated_at": 1794899420,
+    "download_count": 136183
+  },
+  {
+    "name": "cleanshotx",
+    "created_at": 1641286113,
+    "updated_at": 1797570474,
+    "download_count": 131923
+  },
+  {
+    "name": "clean-keyboard",
+    "created_at": 1716468652,
+    "updated_at": 1797853224,
+    "download_count": 90209
+  },
+  {
+    "name": "pomodoro",
+    "created_at": 1671658168,
+    "updated_at": 1794898264,
+    "download_count": 123513
+  },
+  {
+    "name": "lorem-ipsum",
+    "created_at": 1635151621,
+    "updated_at": 1796904832,
+    "download_count": 122645
+  },
+  {
+    "name": "downloads-manager",
+    "created_at": 1661247740,
+    "updated_at": 1797538629,
+    "download_count": 93780
+  },
+  {
+    "name": "remove-paywall",
+    "created_at": 1689080884,
+    "updated_at": 1796646799,
+    "download_count": 96016
+  },
+  {
+    "name": "google-calendar",
+    "created_at": 1740500145,
+    "updated_at": 1797658224,
+    "download_count": 81043
+  },
+  {
+    "name": "youtube",
+    "created_at": 1636026026,
+    "updated_at": 1794900195,
+    "download_count": 120140
+  },
+  {
+    "name": "raycast-gemini",
+    "created_at": 1704881081,
+    "updated_at": 1796279399,
+    "download_count": 94493
+  },
+  {
+    "name": "sips",
+    "created_at": 1678165925,
+    "updated_at": 1797745542,
+    "download_count": 78434
+  },
+  {
+    "name": "screenocr",
+    "created_at": 1682945519,
+    "updated_at": 1794901142,
+    "download_count": 69647
+  },
+  {
+    "name": "audio-device",
+    "created_at": 1642147659,
+    "updated_at": 1797255349,
+    "download_count": 84398
+  },
+  {
+    "name": "music",
+    "created_at": 1637232805,
+    "updated_at": 1797526420,
+    "download_count": 109639
+  },
+  {
+    "name": "tailwindcss",
+    "created_at": 1636360378,
+    "updated_at": 1794898069,
+    "download_count": 88238
+  },
+  {
+    "name": "mole",
+    "created_at": 1773808251,
+    "updated_at": 1797856759,
+    "download_count": 27655
+  },
+  {
+    "name": "port-manager",
+    "created_at": 1645433740,
+    "updated_at": 1796668682,
+    "download_count": 69949
+  },
+  {
+    "name": "shell",
+    "created_at": 1655822167,
+    "updated_at": 1797528190,
+    "download_count": 83720
+  },
+  {
+    "name": "browser-bookmarks",
+    "created_at": 1675852403,
+    "updated_at": 1797937636,
+    "download_count": 74736
+  },
+  {
+    "name": "bitwarden",
+    "created_at": 1635151679,
+    "updated_at": 1797737909,
+    "download_count": 73512
+  },
+  {
+    "name": "toothpick",
+    "created_at": 1649365041,
+    "updated_at": 1797437428,
+    "download_count": 65084
+  },
+  {
+    "name": "google-workspace",
+    "created_at": 1659606999,
+    "updated_at": 1796922188,
+    "download_count": 67335
+  },
+  {
+    "name": "jira",
+    "created_at": 1677508101,
+    "updated_at": 1797524698,
+    "download_count": 74909
+  },
+  {
+    "name": "emoji",
+    "created_at": 1634315031,
+    "updated_at": 1797524721,
+    "download_count": 78606
+  },
+  {
+    "name": "ruler",
+    "created_at": 1688051417,
+    "updated_at": 1797853251,
+    "download_count": 48112
+  },
+  {
+    "name": "perplexity",
+    "created_at": 1699855118,
+    "updated_at": 1794896718,
+    "download_count": 74259
+  },
+  {
+    "name": "docker",
+    "created_at": 1634928690,
+    "updated_at": 1795246220,
+    "download_count": 58467
+  },
+  {
+    "name": "ccusage",
+    "created_at": 1750248091,
+    "updated_at": 1797872260,
+    "download_count": 16650
+  },
+  {
+    "name": "messages",
+    "created_at": 1706189508,
+    "updated_at": 1797228314,
+    "download_count": 57563
+  },
+  {
+    "name": "claude",
+    "created_at": 1712583830,
+    "updated_at": 1795201385,
+    "download_count": 43433
+  },
+  {
+    "name": "google-maps-search",
+    "created_at": 1638872598,
+    "updated_at": 1794896409,
+    "download_count": 57432
+  },
+  {
+    "name": "safari",
+    "created_at": 1635186141,
+    "updated_at": 1796965411,
+    "download_count": 65810
+  },
+  {
+    "name": "easydict",
+    "created_at": 1655376745,
+    "updated_at": 1796004977,
+    "download_count": 44534
+  },
+  {
+    "name": "gmail",
+    "created_at": 1691675353,
+    "updated_at": 1797576199,
+    "download_count": 45324
+  },
+  {
+    "name": "installed-extensions",
+    "created_at": 1697639105,
+    "updated_at": 1796962841,
+    "download_count": 54487
+  },
+  {
+    "name": "change-case",
+    "created_at": 1634651789,
+    "updated_at": 1796617607,
+    "download_count": 60139
+  },
+  {
+    "name": "tailscale",
+    "created_at": 1649364350,
+    "updated_at": 1797227655,
+    "download_count": 20256
+  },
+  {
+    "name": "quit-applications",
+    "created_at": 1666881246,
+    "updated_at": 1794901972,
+    "download_count": 56265
+  },
+  {
+    "name": "tinypng",
+    "created_at": 1661863911,
+    "updated_at": 1796905490,
+    "download_count": 50749
+  },
+  {
+    "name": "raycast-explorer",
+    "created_at": 1681829683,
+    "updated_at": 1794902592,
+    "download_count": 51983
+  },
+  {
+    "name": "whatsapp",
+    "created_at": 1638824252,
+    "updated_at": 1794896848,
+    "download_count": 58114
+  },
+  {
+    "name": "figma-files-raycast-extension",
+    "created_at": 1634586920,
+    "updated_at": 1794895486,
+    "download_count": 54339
+  },
+  {
+    "name": "cursor-recent-projects",
+    "created_at": 1727245476,
+    "updated_at": 1797737820,
+    "download_count": 51779
+  },
+  {
+    "name": "myip",
+    "created_at": 1639658680,
+    "updated_at": 1797526432,
+    "download_count": 55534
+  },
+  {
+    "name": "folder-search",
+    "created_at": 1662631260,
+    "updated_at": 1795209134,
+    "download_count": 56283
+  },
+  {
+    "name": "word-count",
+    "created_at": 1658927521,
+    "updated_at": 1797751048,
+    "download_count": 46782
+  },
+  {
+    "name": "password-generator",
+    "created_at": 1649340932,
+    "updated_at": 1797853247,
+    "download_count": 47441
+  },
+  {
+    "name": "mail",
+    "created_at": 1686309428,
+    "updated_at": 1797524803,
+    "download_count": 50571
+  },
+  {
+    "name": "svgl",
+    "created_at": 1704378731,
+    "updated_at": 1797528255,
+    "download_count": 47387
+  },
+  {
+    "name": "deepcast",
+    "created_at": 1634676636,
+    "updated_at": 1795204677,
+    "download_count": 66929
+  },
+  {
+    "name": "appcleaner",
+    "created_at": 1739518804,
+    "updated_at": 1795195590,
+    "download_count": 40563
+  },
+  {
+    "name": "raycast-ollama",
+    "created_at": 1690964700,
+    "updated_at": 1796274108,
+    "download_count": 45860
+  },
+  {
+    "name": "quick-event",
+    "created_at": 1644994390,
+    "updated_at": 1797751179,
+    "download_count": 47509
+  },
+  {
+    "name": "iterm",
+    "created_at": 1674571144,
+    "updated_at": 1797524687,
+    "download_count": 48138
+  },
+  {
+    "name": "base64",
+    "created_at": 1638194819,
+    "updated_at": 1795197664,
+    "download_count": 46304
+  },
+  {
+    "name": "qrcode-generator",
+    "created_at": 1644432901,
+    "updated_at": 1794901467,
+    "download_count": 41905
+  },
+  {
+    "name": "ray-so",
+    "created_at": 1637100119,
+    "updated_at": 1794974044,
+    "download_count": 57304
+  },
+  {
+    "name": "google-meet",
+    "created_at": 1646559984,
+    "updated_at": 1797539146,
+    "download_count": 41200
+  },
+  {
+    "name": "homeassistant",
+    "created_at": 1634132738,
+    "updated_at": 1797744053,
+    "download_count": 33294
+  },
+  {
+    "name": "uuid-generator",
+    "created_at": 1637939773,
+    "updated_at": 1794894839,
+    "download_count": 39740
+  },
+  {
+    "name": "dia",
+    "created_at": 1745843247,
+    "updated_at": 1797748753,
+    "download_count": 18314
+  },
+  {
+    "name": "amphetamine",
+    "created_at": 1654598926,
+    "updated_at": 1794867297,
+    "download_count": 36697
+  },
+  {
+    "name": "media-converter",
+    "created_at": 1731670772,
+    "updated_at": 1796276839,
+    "download_count": 31800
+  },
+  {
+    "name": "imessage-2fa",
+    "created_at": 1665757833,
+    "updated_at": 1795230140,
+    "download_count": 43295
+  },
+  {
+    "name": "model-context-protocol-registry",
+    "created_at": 1746532403,
+    "updated_at": 1797961395,
+    "download_count": 46867
+  },
+  {
+    "name": "raindrop-io",
+    "created_at": 1634642181,
+    "updated_at": 1796995378,
+    "download_count": 45176
+  },
+  {
+    "name": "weather",
+    "created_at": 1634128624,
+    "updated_at": 1794896504,
+    "download_count": 48008
+  },
+  {
+    "name": "raycast-apple-intelligence",
+    "created_at": 1730926769,
+    "updated_at": 1794902529,
+    "download_count": 42682
+  },
+  {
+    "name": "screenshot",
+    "created_at": 1671610716,
+    "updated_at": 1794901190,
+    "download_count": 35042
+  },
+  {
+    "name": "google-drive",
+    "created_at": 1651047334,
+    "updated_at": 1794896331,
+    "download_count": 35870
+  },
+  {
+    "name": "agent-usage",
+    "created_at": 1771594598,
+    "updated_at": 1797868071,
+    "download_count": 5245
+  },
+  {
+    "name": "wikipedia",
+    "created_at": 1642424625,
+    "updated_at": 1796905556,
+    "download_count": 50921
+  },
+  {
+    "name": "things",
+    "created_at": 1634711341,
+    "updated_at": 1797245825,
+    "download_count": 44711
+  },
+  {
+    "name": "spark",
+    "created_at": 1794923711,
+    "updated_at": 1797528225,
+    "download_count": 3766
+  },
+  {
+    "name": "unix-timestamp",
+    "created_at": 1640191446,
+    "updated_at": 1794894384,
+    "download_count": 34718
+  },
+  {
+    "name": "vscode-project-manager",
+    "created_at": 1635453172,
+    "updated_at": 1794895358,
+    "download_count": 55377
+  },
+  {
+    "name": "cheatsheets",
+    "created_at": 1644478734,
+    "updated_at": 1795201027,
+    "download_count": 46052
+  },
+  {
+    "name": "openai-gpt",
+    "created_at": 1663255501,
+    "updated_at": 1794900538,
+    "download_count": 64953
+  },
+  {
+    "name": "git-repos",
+    "created_at": 1634144963,
+    "updated_at": 1794895142,
+    "download_count": 33072
+  },
+  {
+    "name": "random",
+    "created_at": 1635884919,
+    "updated_at": 1796904964,
+    "download_count": 39742
+  },
+  {
+    "name": "spotify-controls",
+    "created_at": 1633969432,
+    "updated_at": 1794894727,
+    "download_count": 48888
+  },
+  {
+    "name": "paste-as-plain-text",
+    "created_at": 1649310989,
+    "updated_at": 1794894404,
+    "download_count": 29542
+  },
+  {
+    "name": "curl",
+    "created_at": 1662039093,
+    "updated_at": 1797853233,
+    "download_count": 31354
+  },
+  {
+    "name": "jetbrains",
+    "created_at": 1634498719,
+    "updated_at": 1794893796,
+    "download_count": 36945
+  },
+  {
+    "name": "zen-browser",
+    "created_at": 1729153823,
+    "updated_at": 1797324354,
+    "download_count": 26505
+  },
+  {
+    "name": "google-fonts",
+    "created_at": 1659543208,
+    "updated_at": 1797942811,
+    "download_count": 32804
+  },
+  {
+    "name": "unsplash",
+    "created_at": 1644330498,
+    "updated_at": 1794894441,
+    "download_count": 40358
+  },
+  {
+    "name": "raycast-wallpaper",
+    "created_at": 1649679713,
+    "updated_at": 1794894429,
+    "download_count": 25453
+  },
+  {
+    "name": "hacker-news",
+    "created_at": 1633969223,
+    "updated_at": 1797575197,
+    "download_count": 25986
+  },
+  {
+    "name": "ip-geolocation",
+    "created_at": 1652269967,
+    "updated_at": 1797738866,
+    "download_count": 29862
+  },
+  {
+    "name": "iconify",
+    "created_at": 1648739446,
+    "updated_at": 1796904771,
+    "download_count": 32017
+  },
+  {
+    "name": "copy-path",
+    "created_at": 1650458390,
+    "updated_at": 1797576375,
+    "download_count": 25438
+  },
+  {
+    "name": "dropover",
+    "created_at": 1681380636,
+    "updated_at": 1795206432,
+    "download_count": 30788
+  },
+  {
+    "name": "search-npm",
+    "created_at": 1634720205,
+    "updated_at": 1796905461,
+    "download_count": 26411
+  },
+  {
+    "name": "ticktick",
+    "created_at": 1638195145,
+    "updated_at": 1797245646,
+    "download_count": 27259
+  },
+  {
+    "name": "ghostty",
+    "created_at": 1736334298,
+    "updated_at": 1796964677,
+    "download_count": 19696
+  },
+  {
+    "name": "youtube-music",
+    "created_at": 1660800692,
+    "updated_at": 1796276691,
+    "download_count": 26367
+  },
+  {
+    "name": "terminalfinder",
+    "created_at": 1639031083,
+    "updated_at": 1797732615,
+    "download_count": 27150
+  },
+  {
+    "name": "word-search",
+    "created_at": 1644173982,
+    "updated_at": 1796905567,
+    "download_count": 30318
+  },
+  {
+    "name": "google-chrome-profiles",
+    "created_at": 1640863373,
+    "updated_at": 1796962838,
+    "download_count": 17491
+  },
+  {
+    "name": "reddit-search",
+    "created_at": 1646383590,
+    "updated_at": 1796795361,
+    "download_count": 26321
+  },
+  {
+    "name": "file-manager",
+    "created_at": 1637186084,
+    "updated_at": 1794895554,
+    "download_count": 35247
+  },
+  {
+    "name": "vitals",
+    "created_at": 1797140550,
+    "updated_at": 1797400791,
+    "download_count": 149
+  },
+  {
+    "name": "open-folders",
+    "created_at": 1715070793,
+    "updated_at": 1795164978,
+    "download_count": 23463
+  },
+  {
+    "name": "unicode-symbols",
+    "created_at": 1637138975,
+    "updated_at": 1797597317,
+    "download_count": 22817
+  },
+  {
+    "name": "brave",
+    "created_at": 1649184210,
+    "updated_at": 1797523451,
+    "download_count": 18922
+  },
+  {
+    "name": "microsoft-teams",
+    "created_at": 1681406278,
+    "updated_at": 1794894056,
+    "download_count": 22560
+  },
+  {
+    "name": "skills",
+    "created_at": 1770820229,
+    "updated_at": 1797739043,
+    "download_count": 10743
+  },
+  {
+    "name": "gitlab",
+    "created_at": 1634126995,
+    "updated_at": 1797566431,
+    "download_count": 25225
+  },
+  {
+    "name": "calendar",
+    "created_at": 1636562916,
+    "updated_at": 1795200332,
+    "download_count": 27515
+  },
+  {
+    "name": "quicktime",
+    "created_at": 1649140228,
+    "updated_at": 1794901900,
+    "download_count": 18001
+  },
+  {
+    "name": "easy-ocr",
+    "created_at": 1698920277,
+    "updated_at": 1796580136,
+    "download_count": 13825
+  },
+  {
+    "name": "qr-code-scanner",
+    "created_at": 1640019131,
+    "updated_at": 1794901436,
+    "download_count": 20413
+  },
+  {
+    "name": "vim-bro",
+    "created_at": 1649360328,
+    "updated_at": 1794895239,
+    "download_count": 25119
+  },
+  {
+    "name": "zed-recent-projects",
+    "created_at": 1679977696,
+    "updated_at": 1797228179,
+    "download_count": 18798
+  },
+  {
+    "name": "http-status-codes",
+    "created_at": 1648220045,
+    "updated_at": 1795212824,
+    "download_count": 23361
+  },
+  {
+    "name": "raycast-timezone-converter",
+    "created_at": 1676893847,
+    "updated_at": 1794899453,
+    "download_count": 24103
+  },
+  {
+    "name": "fantastical",
+    "created_at": 1660196126,
+    "updated_at": 1795208306,
+    "download_count": 23825
+  },
+  {
+    "name": "todo-list",
+    "created_at": 1634760026,
+    "updated_at": 1794974419,
+    "download_count": 21026
+  },
+  {
+    "name": "jwt-decoder",
+    "created_at": 1650658631,
+    "updated_at": 1797329406,
+    "download_count": 20248
+  },
+  {
+    "name": "diff-checker",
+    "created_at": 1644479236,
+    "updated_at": 1795205120,
+    "download_count": 23716
+  },
+  {
+    "name": "battery-health",
+    "created_at": 1657001694,
+    "updated_at": 1794870059,
+    "download_count": 24321
+  },
+  {
+    "name": "devutils",
+    "created_at": 1671569991,
+    "updated_at": 1794890525,
+    "download_count": 28249
+  },
+  {
+    "name": "codex",
+    "created_at": 1784406844,
+    "updated_at": 1797523515,
+    "download_count": 1364
+  },
+  {
+    "name": "shottr",
+    "created_at": 1728886877,
+    "updated_at": 1794902549,
+    "download_count": 15868
+  },
+  {
+    "name": "aerospace",
+    "created_at": 1715073386,
+    "updated_at": 1794866670,
+    "download_count": 19280
+  },
+  {
+    "name": "kaomoji-search",
+    "created_at": 1643797026,
+    "updated_at": 1795214275,
+    "download_count": 9997
+  },
+  {
+    "name": "stock-tracker",
+    "created_at": 1679978529,
+    "updated_at": 1796913524,
+    "download_count": 7574
+  },
+  {
+    "name": "can-i-use",
+    "created_at": 1640078449,
+    "updated_at": 1796904419,
+    "download_count": 14691
+  },
+  {
+    "name": "meme-generator",
+    "created_at": 1665088761,
+    "updated_at": 1794901892,
+    "download_count": 16908
+  },
+  {
+    "name": "currency-exchange",
+    "created_at": 1654762558,
+    "updated_at": 1795204097,
+    "download_count": 21835
+  },
+  {
+    "name": "flush-dns",
+    "created_at": 1686751983,
+    "updated_at": 1795779317,
+    "download_count": 16497
+  },
+  {
+    "name": "vercast",
+    "created_at": 1634308844,
+    "updated_at": 1797167404,
+    "download_count": 15197
+  },
+  {
+    "name": "search-mdn",
+    "created_at": 1634928443,
+    "updated_at": 1796905450,
+    "download_count": 21912
+  },
+  {
+    "name": "mac-performance-monitor",
+    "created_at": 1795756277,
+    "updated_at": 1797275207,
+    "download_count": 170
+  },
+  {
+    "name": "apple-maps-search",
+    "created_at": 1653539931,
+    "updated_at": 1795195702,
+    "download_count": 20203
+  },
+  {
+    "name": "dash",
+    "created_at": 1635167908,
+    "updated_at": 1797524643,
+    "download_count": 26336
+  },
+  {
+    "name": "obsidian-smart-capture",
+    "created_at": 1692777137,
+    "updated_at": 1796314276,
+    "download_count": 17420
+  },
+  {
+    "name": "rex-mission-control",
+    "created_at": 1796279085,
+    "updated_at": 1797826892,
+    "download_count": 268
+  },
+  {
+    "name": "url-tools",
+    "created_at": 1644907445,
+    "updated_at": 1794974484,
+    "download_count": 15473
+  },
+  {
+    "name": "easy-new-file",
+    "created_at": 1650619900,
+    "updated_at": 1795206721,
+    "download_count": 15628
+  },
+  {
+    "name": "brew-services",
+    "created_at": 1634849165,
+    "updated_at": 1795200012,
+    "download_count": 20613
+  },
+  {
+    "name": "granola",
+    "created_at": 1746016503,
+    "updated_at": 1796960527,
+    "download_count": 9332
+  },
+  {
+    "name": "summarize-youtube-video-with-ai",
+    "created_at": 1685706647,
+    "updated_at": 1797480584,
+    "download_count": 18258
+  },
+  {
+    "name": "rectangle",
+    "created_at": 1718875676,
+    "updated_at": 1794895102,
+    "download_count": 14538
+  },
+  {
+    "name": "instagram-media-downloader",
+    "created_at": 1747816948,
+    "updated_at": 1794901859,
+    "download_count": 8520
+  },
+  {
+    "name": "raycast-arcade",
+    "created_at": 1691736911,
+    "updated_at": 1796915587,
+    "download_count": 11033
+  },
+  {
+    "name": "browser-tabs",
+    "created_at": 1719998064,
+    "updated_at": 1797324573,
+    "download_count": 11553
+  },
+  {
+    "name": "mozilla-firefox",
+    "created_at": 1671510925,
+    "updated_at": 1795373117,
+    "download_count": 15916
+  },
+  {
+    "name": "ardia",
+    "created_at": 1796741742,
+    "updated_at": 1797523390,
+    "download_count": 141
+  },
+  {
+    "name": "superwhisper",
+    "created_at": 1704924574,
+    "updated_at": 1797009002,
+    "download_count": 11256
+  },
+  {
+    "name": "slack-status",
+    "created_at": 1634944355,
+    "updated_at": 1797167631,
+    "download_count": 20140
+  },
+  {
+    "name": "terminal",
+    "created_at": 1668689893,
+    "updated_at": 1794898501,
+    "download_count": 16449
+  },
+  {
+    "name": "confluence",
+    "created_at": 1643633926,
+    "updated_at": 1797841240,
+    "download_count": 16704
+  },
+  {
+    "name": "url-shortener",
+    "created_at": 1692696574,
+    "updated_at": 1794894719,
+    "download_count": 13867
+  },
+  {
+    "name": "connect-to-vpn",
+    "created_at": 1645133189,
+    "updated_at": 1796991008,
+    "download_count": 13713
+  },
+  {
+    "name": "mute-microphone",
+    "created_at": 1686819777,
+    "updated_at": 1794897722,
+    "download_count": 8636
+  },
+  {
+    "name": "youtube-search",
+    "created_at": 1741167793,
+    "updated_at": 1794900152,
+    "download_count": 12150
+  },
+  {
+    "name": "keyboard-brightness",
+    "created_at": 1704796576,
+    "updated_at": 1796633547,
+    "download_count": 10514
+  },
+  {
+    "name": "world-clock",
+    "created_at": 1653541477,
+    "updated_at": 1797828444,
+    "download_count": 10058
+  },
+  {
+    "name": "open-with-app",
+    "created_at": 1635149688,
+    "updated_at": 1794900524,
+    "download_count": 17012
+  },
+  {
+    "name": "amazon-search",
+    "created_at": 1702378409,
+    "updated_at": 1795494863,
+    "download_count": 12765
+  },
+  {
+    "name": "google-tasks",
+    "created_at": 1671454304,
+    "updated_at": 1797323938,
+    "download_count": 12562
+  },
+  {
+    "name": "xcode",
+    "created_at": 1634329607,
+    "updated_at": 1797525741,
+    "download_count": 18221
+  },
+  {
+    "name": "ssh-manager",
+    "created_at": 1649191060,
+    "updated_at": 1795595689,
+    "download_count": 12705
+  },
+  {
+    "name": "wi-fi",
+    "created_at": 1656599380,
+    "updated_at": 1797566800,
+    "download_count": 19589
+  },
+  {
+    "name": "siri",
+    "created_at": 1740152984,
+    "updated_at": 1797528205,
+    "download_count": 11983
+  },
+  {
+    "name": "remove-background",
+    "created_at": 1642510924,
+    "updated_at": 1795584545,
+    "download_count": 18079
+  },
+  {
+    "name": "link-cleaner",
+    "created_at": 1661949899,
+    "updated_at": 1795215401,
+    "download_count": 12741
+  },
+  {
+    "name": "everything-search",
+    "created_at": 1757685502,
+    "updated_at": 1796618235,
+    "download_count": 7930
+  },
+  {
+    "name": "year-in-progress",
+    "created_at": 1674650450,
+    "updated_at": 1794899993,
+    "download_count": 12738
+  },
+  {
+    "name": "doorstopper",
+    "created_at": 1742536372,
+    "updated_at": 1797418955,
+    "download_count": 2373
+  },
+  {
+    "name": "steam",
+    "created_at": 1655529483,
+    "updated_at": 1797528242,
+    "download_count": 13235
+  },
+  {
+    "name": "system-information",
+    "created_at": 1693484243,
+    "updated_at": 1794897853,
+    "download_count": 9691
+  },
+  {
+    "name": "claudecast",
+    "created_at": 1769199688,
+    "updated_at": 1794872767,
+    "download_count": 3650
+  },
+  {
+    "name": "github-repository-search",
+    "created_at": 1634916202,
+    "updated_at": 1796959603,
+    "download_count": 18482
+  },
+  {
+    "name": "temporary-email",
+    "created_at": 1649364021,
+    "updated_at": 1794898449,
+    "download_count": 13313
+  },
+  {
+    "name": "cyberchef",
+    "created_at": 1707378950,
+    "updated_at": 1795204290,
+    "download_count": 11534
+  },
+  {
+    "name": "markdown-reference",
+    "created_at": 1641997568,
+    "updated_at": 1794901169,
+    "download_count": 13723
+  },
+  {
+    "name": "lucide-icons",
+    "created_at": 1660657970,
+    "updated_at": 1796904848,
+    "download_count": 10051
+  },
+  {
+    "name": "microsoft-edge",
+    "created_at": 1637570786,
+    "updated_at": 1796636431,
+    "download_count": 15676
+  },
+  {
+    "name": "thesaurus",
+    "created_at": 1680780805,
+    "updated_at": 1794898967,
+    "download_count": 10327
+  },
+  {
+    "name": "pdf-tools",
+    "created_at": 1724053127,
+    "updated_at": 1797312764,
+    "download_count": 9941
+  },
+  {
+    "name": "search-notion",
+    "created_at": 1634630733,
+    "updated_at": 1794974133,
+    "download_count": 18251
+  },
+  {
+    "name": "asana",
+    "created_at": 1660812472,
+    "updated_at": 1797523401,
+    "download_count": 11499
+  },
+  {
+    "name": "toggle-menu-bar",
+    "created_at": 1684214894,
+    "updated_at": 1794900330,
+    "download_count": 12929
+  },
+  {
+    "name": "imdb",
+    "created_at": 1637140679,
+    "updated_at": 1797524676,
+    "download_count": 16022
+  },
+  {
+    "name": "craftdocs",
+    "created_at": 1653278002,
+    "updated_at": 1794877052,
+    "download_count": 15889
+  },
+  {
+    "name": "toggl-track",
+    "created_at": 1643269254,
+    "updated_at": 1794899755,
+    "download_count": 15486
+  },
+  {
+    "name": "ipcheck-ing",
+    "created_at": 1734722518,
+    "updated_at": 1797427088,
+    "download_count": 2698
+  },
+  {
+    "name": "markdown-tasks",
+    "created_at": 1797243236,
+    "updated_at": 1797865066,
+    "download_count": 88
+  },
+  {
+    "name": "recents",
+    "created_at": 1665057442,
+    "updated_at": 1794895036,
+    "download_count": 13592
+  },
+  {
+    "name": "facetime",
+    "created_at": 1645432376,
+    "updated_at": 1795208212,
+    "download_count": 16888
+  },
+  {
+    "name": "regex-tester",
+    "created_at": 1656391201,
+    "updated_at": 1794895301,
+    "download_count": 14705
+  },
+  {
+    "name": "readwise-reader",
+    "created_at": 1676896409,
+    "updated_at": 1794894883,
+    "download_count": 9626
+  },
+  {
+    "name": "github-copilot",
+    "created_at": 1756400628,
+    "updated_at": 1795796832,
+    "download_count": 12320
+  },
+  {
+    "name": "remove-background-powered-by-mac",
+    "created_at": 1713440174,
+    "updated_at": 1795005051,
+    "download_count": 12205
+  },
+  {
+    "name": "do-not-disturb",
+    "created_at": 1703162573,
+    "updated_at": 1795205954,
+    "download_count": 12623
+  },
+  {
+    "name": "perplexity-api",
+    "created_at": 1707380502,
+    "updated_at": 1794896707,
+    "download_count": 14638
+  },
+  {
+    "name": "raycast-icons",
+    "created_at": 1634485013,
+    "updated_at": 1794902697,
+    "download_count": 12581
+  },
+  {
+    "name": "browser-history",
+    "created_at": 1670918133,
+    "updated_at": 1795200137,
+    "download_count": 12189
+  },
+  {
+    "name": "cloudflare",
+    "created_at": 1645546170,
+    "updated_at": 1797426691,
+    "download_count": 6481
+  },
+  {
+    "name": "shortcuts-search",
+    "created_at": 1700537484,
+    "updated_at": 1794902534,
+    "download_count": 8732
+  },
+  {
+    "name": "font-sniper",
+    "created_at": 1768466056,
+    "updated_at": 1796297370,
+    "download_count": 7371
+  },
+  {
+    "name": "google-lens",
+    "created_at": 1754317290,
+    "updated_at": 1795211771,
+    "download_count": 6296
+  },
+  {
+    "name": "promptlab",
+    "created_at": 1687387242,
+    "updated_at": 1794974004,
+    "download_count": 14411
+  },
+  {
+    "name": "snippetslab",
+    "created_at": 1728888910,
+    "updated_at": 1794907491,
+    "download_count": 9786
+  },
+  {
+    "name": "antigravity",
+    "created_at": 1763630302,
+    "updated_at": 1797427104,
+    "download_count": 4673
+  },
+  {
+    "name": "toolbox",
+    "created_at": 1638541357,
+    "updated_at": 1794900510,
+    "download_count": 11105
+  },
+  {
+    "name": "screen-saver",
+    "created_at": 1656671723,
+    "updated_at": 1794900436,
+    "download_count": 11788
+  },
+  {
+    "name": "night-light",
+    "created_at": 1658308478,
+    "updated_at": 1796962844,
+    "download_count": 7438
+  },
+  {
+    "name": "hue",
+    "created_at": 1662785965,
+    "updated_at": 1797524667,
+    "download_count": 9095
+  },
+  {
+    "name": "capacities",
+    "created_at": 1714487080,
+    "updated_at": 1796731909,
+    "download_count": 7921
+  },
+  {
+    "name": "tldr",
+    "created_at": 1637570545,
+    "updated_at": 1797525643,
+    "download_count": 12352
+  },
+  {
+    "name": "bear",
+    "created_at": 1635276083,
+    "updated_at": 1797523420,
+    "download_count": 16012
+  },
+  {
+    "name": "microsoft-teams-calling",
+    "created_at": 1681280368,
+    "updated_at": 1794894016,
+    "download_count": 11373
+  },
+  {
+    "name": "quick-notes",
+    "created_at": 1712745822,
+    "updated_at": 1797311790,
+    "download_count": 8554
+  },
+  {
+    "name": "proton-pass",
+    "created_at": 1771477580,
+    "updated_at": 1797961656,
+    "download_count": 2570
+  },
+  {
+    "name": "macos-tweaks",
+    "created_at": 1777539117,
+    "updated_at": 1796999835,
+    "download_count": 1855
+  },
+  {
+    "name": "git-commands",
+    "created_at": 1692178714,
+    "updated_at": 1795210960,
+    "download_count": 11181
+  },
+  {
+    "name": "f1-standings",
+    "created_at": 1645434630,
+    "updated_at": 1796982638,
+    "download_count": 8397
+  },
+  {
+    "name": "discord",
+    "created_at": 1651297474,
+    "updated_at": 1795205202,
+    "download_count": 9441
+  },
+  {
+    "name": "sf-symbols-search",
+    "created_at": 1641552955,
+    "updated_at": 1795458459,
+    "download_count": 12536
+  },
+  {
+    "name": "hermes-agent",
+    "created_at": 1778005492,
+    "updated_at": 1795608494,
+    "download_count": 1849
+  },
+  {
+    "name": "claude-code-cheatsheet",
+    "created_at": 1750796979,
+    "updated_at": 1795201317,
+    "download_count": 7047
+  },
+  {
+    "name": "deepseeker",
+    "created_at": 1736492237,
+    "updated_at": 1794878414,
+    "download_count": 12455
+  },
+  {
+    "name": "single-disk-eject",
+    "created_at": 1637274009,
+    "updated_at": 1797538504,
+    "download_count": 10652
+  },
+  {
+    "name": "web-converter",
+    "created_at": 1661927548,
+    "updated_at": 1797853230,
+    "download_count": 9420
+  },
+  {
+    "name": "whois",
+    "created_at": 1682941021,
+    "updated_at": 1797525720,
+    "download_count": 7519
+  },
+  {
+    "name": "reclaim-ai",
+    "created_at": 1689406076,
+    "updated_at": 1794895067,
+    "download_count": 15309
+  },
+  {
+    "name": "year-in-dots",
+    "created_at": 1797570127,
+    "updated_at": 1797781966,
+    "download_count": 45
+  },
+  {
+    "name": "aws",
+    "created_at": 1636560596,
+    "updated_at": 1797939254,
+    "download_count": 11858
+  },
+  {
+    "name": "mac-app-store-search",
+    "created_at": 1714421082,
+    "updated_at": 1796904856,
+    "download_count": 10973
+  },
+  {
+    "name": "date-converter",
+    "created_at": 1686814950,
+    "updated_at": 1794878075,
+    "download_count": 7114
+  },
+  {
+    "name": "mcp",
+    "created_at": 1741884497,
+    "updated_at": 1797524810,
+    "download_count": 9774
+  },
+  {
+    "name": "open-in-visual-studio-code",
+    "created_at": 1661535167,
+    "updated_at": 1797853241,
+    "download_count": 14170
+  },
+  {
+    "name": "date-format-converter",
+    "created_at": 1649360071,
+    "updated_at": 1795204514,
+    "download_count": 10353
+  },
+  {
+    "name": "apple-photos",
+    "created_at": 1773358052,
+    "updated_at": 1797598048,
+    "download_count": 1511
+  },
+  {
+    "name": "displayplacer",
+    "created_at": 1637742066,
+    "updated_at": 1794892076,
+    "download_count": 9854
+  },
+  {
+    "name": "claude-code-launcher",
+    "created_at": 1759216739,
+    "updated_at": 1795201347,
+    "download_count": 4810
+  },
+  {
+    "name": "hypersonic",
+    "created_at": 1656316651,
+    "updated_at": 1794900323,
+    "download_count": 12447
+  },
+  {
+    "name": "hide-all-apps",
+    "created_at": 1668670587,
+    "updated_at": 1794898837,
+    "download_count": 9322
+  },
+  {
+    "name": "keyboard-shortcut-sequences",
+    "created_at": 1681369219,
+    "updated_at": 1794894613,
+    "download_count": 6869
+  },
+  {
+    "name": "font-awesome",
+    "created_at": 1665898875,
+    "updated_at": 1797853235,
+    "download_count": 10567
+  },
+  {
+    "name": "network-speed",
+    "created_at": 1666781150,
+    "updated_at": 1794898427,
+    "download_count": 9153
+  },
+  {
+    "name": "thoughts-left",
+    "created_at": 1797304996,
+    "updated_at": 1797304996,
+    "download_count": 51
+  },
+  {
+    "name": "sonos",
+    "created_at": 1707308738,
+    "updated_at": 1797528223,
+    "download_count": 5019
+  },
+  {
+    "name": "obsidian-tasks",
+    "created_at": 1744364352,
+    "updated_at": 1794899635,
+    "download_count": 5125
+  },
+  {
+    "name": "cursor-agents",
+    "created_at": 1756909826,
+    "updated_at": 1796642985,
+    "download_count": 7799
+  },
+  {
+    "name": "betterdisplay",
+    "created_at": 1741012537,
+    "updated_at": 1794870676,
+    "download_count": 6827
+  },
+  {
+    "name": "text-shortcuts",
+    "created_at": 1650953689,
+    "updated_at": 1794898709,
+    "download_count": 8724
+  },
+  {
+    "name": "anki",
+    "created_at": 1722941623,
+    "updated_at": 1797523368,
+    "download_count": 7515
+  },
+  {
+    "name": "typewhisper",
+    "created_at": 1772808837,
+    "updated_at": 1794894032,
+    "download_count": 4187
+  },
+  {
+    "name": "mailsy",
+    "created_at": 1654836458,
+    "updated_at": 1794900752,
+    "download_count": 6913
+  },
+  {
+    "name": "text-replacements",
+    "created_at": 1714125472,
+    "updated_at": 1794898676,
+    "download_count": 7875
+  },
+  {
+    "name": "openai-translator",
+    "created_at": 1679476840,
+    "updated_at": 1794900565,
+    "download_count": 11138
+  },
+  {
+    "name": "script-commands",
+    "created_at": 1639150422,
+    "updated_at": 1794901218,
+    "download_count": 10091
+  },
+  {
+    "name": "time-tracking",
+    "created_at": 1713269996,
+    "updated_at": 1796652708,
+    "download_count": 5545
+  },
+  {
+    "name": "droppy",
+    "created_at": 1796989408,
+    "updated_at": 1796989409,
+    "download_count": 196
+  },
+  {
+    "name": "two-factor-authentication-code-generator",
+    "created_at": 1634711208,
+    "updated_at": 1794901187,
+    "download_count": 7650
+  },
+  {
+    "name": "twitter",
+    "created_at": 1635005985,
+    "updated_at": 1794901175,
+    "download_count": 12815
+  },
+  {
+    "name": "wispr-flow",
+    "created_at": 1770348260,
+    "updated_at": 1796261708,
+    "download_count": 2571
+  },
+  {
+    "name": "brightness-control",
+    "created_at": 1659523427,
+    "updated_at": 1795200079,
+    "download_count": 7074
+  },
+  {
+    "name": "fancy-text",
+    "created_at": 1731685582,
+    "updated_at": 1795208291,
+    "download_count": 6372
+  },
+  {
+    "name": "markdown-to-rich-text",
+    "created_at": 1721814159,
+    "updated_at": 1794901283,
+    "download_count": 4957
+  },
+  {
+    "name": "session",
+    "created_at": 1654579866,
+    "updated_at": 1794901970,
+    "download_count": 9427
+  },
+  {
+    "name": "one-thing",
+    "created_at": 1666687162,
+    "updated_at": 1794900179,
+    "download_count": 11055
+  },
+  {
+    "name": "trello",
+    "created_at": 1646672043,
+    "updated_at": 1797525656,
+    "download_count": 7332
+  },
+  {
+    "name": "ratecast-crypto-currency-rates",
+    "created_at": 1796962847,
+    "updated_at": 1797941320,
+    "download_count": 190
+  },
+  {
+    "name": "chatgpt-quick-actions",
+    "created_at": 1682842016,
+    "updated_at": 1794872073,
+    "download_count": 14503
+  },
+  {
+    "name": "clipboard-editor",
+    "created_at": 1663782862,
+    "updated_at": 1794874043,
+    "download_count": 8514
+  },
+  {
+    "name": "airpods-noise-control",
+    "created_at": 1678718071,
+    "updated_at": 1794866985,
+    "download_count": 9860
+  },
+  {
+    "name": "ohmyzsh-plugins",
+    "created_at": 1664767922,
+    "updated_at": 1794899937,
+    "download_count": 8293
+  },
+  {
+    "name": "herdr",
+    "created_at": 1784800461,
+    "updated_at": 1797524647,
+    "download_count": 1696
+  },
+  {
+    "name": "raycast-store-updates",
+    "created_at": 1770255349,
+    "updated_at": 1794893944,
+    "download_count": 3049
+  },
+  {
+    "name": "wolfram-alpha",
+    "created_at": 1643022521,
+    "updated_at": 1794899423,
+    "download_count": 10564
+  },
+  {
+    "name": "daily-dev",
+    "created_at": 1797400282,
+    "updated_at": 1797418440,
+    "download_count": 39
+  },
+  {
+    "name": "tableplus",
+    "created_at": 1634831238,
+    "updated_at": 1796279289,
+    "download_count": 9493
+  },
+  {
+    "name": "zotero",
+    "created_at": 1634590956,
+    "updated_at": 1796646927,
+    "download_count": 9131
+  },
+  {
+    "name": "handy",
+    "created_at": 1773918762,
+    "updated_at": 1797524860,
+    "download_count": 2189
+  },
+  {
+    "name": "vivaldi",
+    "created_at": 1671522627,
+    "updated_at": 1794895397,
+    "download_count": 6129
+  },
+  {
+    "name": "manage-clickup-tasks",
+    "created_at": 1642676354,
+    "updated_at": 1795202286,
+    "download_count": 10192
+  },
+  {
+    "name": "keepassxc",
+    "created_at": 1644567804,
+    "updated_at": 1797938195,
+    "download_count": 5770
+  },
+  {
+    "name": "shadcn-ui",
+    "created_at": 1686777465,
+    "updated_at": 1794902066,
+    "download_count": 5186
+  },
+  {
+    "name": "type-snob",
+    "created_at": 1679772283,
+    "updated_at": 1794893876,
+    "download_count": 7188
+  },
+  {
+    "name": "the-downloader",
+    "created_at": 1793277829,
+    "updated_at": 1797937703,
+    "download_count": 193
+  },
+  {
+    "name": "shell-history",
+    "created_at": 1719562702,
+    "updated_at": 1797576845,
+    "download_count": 6211
+  },
+  {
+    "name": "wireguard",
+    "created_at": 1678789998,
+    "updated_at": 1794899272,
+    "download_count": 5037
+  },
+  {
+    "name": "wifi-password-reveal",
+    "created_at": 1682508325,
+    "updated_at": 1794897945,
+    "download_count": 6939
+  },
+  {
+    "name": "raycast-bard-ai",
+    "created_at": 1685093573,
+    "updated_at": 1794902549,
+    "download_count": 13302
+  },
+  {
+    "name": "json-editor",
+    "created_at": 1672917738,
+    "updated_at": 1794894078,
+    "download_count": 5535
+  },
+  {
+    "name": "itranslate",
+    "created_at": 1660134572,
+    "updated_at": 1795213632,
+    "download_count": 12269
+  },
+  {
+    "name": "orca",
+    "created_at": 1790948911,
+    "updated_at": 1797660473,
+    "download_count": 312
+  },
+  {
+    "name": "telegram",
+    "created_at": 1770188313,
+    "updated_at": 1795187690,
+    "download_count": 3558
+  },
+  {
+    "name": "encoding-tools",
+    "created_at": 1650630361,
+    "updated_at": 1794893975,
+    "download_count": 6062
+  },
+  {
+    "name": "t3-code",
+    "created_at": 1790889212,
+    "updated_at": 1797326947,
+    "download_count": 345
+  },
+  {
+    "name": "random-password-generator",
+    "created_at": 1649942089,
+    "updated_at": 1794902348,
+    "download_count": 5507
+  },
+  {
+    "name": "toggle-desktop-visibility",
+    "created_at": 1652176603,
+    "updated_at": 1794899766,
+    "download_count": 5180
+  },
+  {
+    "name": "fetch-youtube-transcript",
+    "created_at": 1732618052,
+    "updated_at": 1797751065,
+    "download_count": 4778
+  },
+  {
+    "name": "ai-gen",
+    "created_at": 1667969867,
+    "updated_at": 1795194857,
+    "download_count": 11933
+  },
+  {
+    "name": "ihosts",
+    "created_at": 1662459115,
+    "updated_at": 1795373784,
+    "download_count": 6257
+  },
+  {
+    "name": "color-casket",
+    "created_at": 1650905278,
+    "updated_at": 1794875106,
+    "download_count": 9460
+  },
+  {
+    "name": "bitly-url-shortener",
+    "created_at": 1638823411,
+    "updated_at": 1795198888,
+    "download_count": 9712
+  },
+  {
+    "name": "devdocs",
+    "created_at": 1636533483,
+    "updated_at": 1796904490,
+    "download_count": 9864
+  },
+  {
+    "name": "grok-bots",
+    "created_at": 1795757472,
+    "updated_at": 1796262208,
+    "download_count": 152
+  },
+  {
+    "name": "ente-auth",
+    "created_at": 1729497270,
+    "updated_at": 1797539279,
+    "download_count": 3716
+  },
+  {
+    "name": "input-switcher",
+    "created_at": 1646953071,
+    "updated_at": 1797597324,
+    "download_count": 5731
+  },
+  {
+    "name": "premier-league",
+    "created_at": 1650478197,
+    "updated_at": 1796979288,
+    "download_count": 3554
+  },
+  {
+    "name": "whisper-dictation",
+    "created_at": 1749124039,
+    "updated_at": 1794897798,
+    "download_count": 6196
+  },
+  {
+    "name": "flow",
+    "created_at": 1638824427,
+    "updated_at": 1797524774,
+    "download_count": 9302
+  },
+  {
+    "name": "thaw",
+    "created_at": 1774902321,
+    "updated_at": 1797525630,
+    "download_count": 1667
+  },
+  {
+    "name": "list-keyboard-maestro-macros",
+    "created_at": 1646232964,
+    "updated_at": 1795214373,
+    "download_count": 10544
+  },
+  {
+    "name": "menubar-weather",
+    "created_at": 1669228902,
+    "updated_at": 1794904416,
+    "download_count": 8981
+  },
+  {
+    "name": "spell",
+    "created_at": 1712669404,
+    "updated_at": 1797528227,
+    "download_count": 4345
+  },
+  {
+    "name": "say",
+    "created_at": 1715857871,
+    "updated_at": 1797528176,
+    "download_count": 3597
+  },
+  {
+    "name": "numi",
+    "created_at": 1657793633,
+    "updated_at": 1797526496,
+    "download_count": 8775
+  },
+  {
+    "name": "youdao-translate",
+    "created_at": 1635231411,
+    "updated_at": 1794900069,
+    "download_count": 8131
+  },
+  {
+    "name": "raycast-svgo",
+    "created_at": 1660112074,
+    "updated_at": 1797528259,
+    "download_count": 4145
+  },
+  {
+    "name": "yafw",
+    "created_at": 1714475207,
+    "updated_at": 1797525755,
+    "download_count": 6212
+  },
+  {
+    "name": "beat-per-minute",
+    "created_at": 1662394532,
+    "updated_at": 1795197749,
+    "download_count": 5450
+  },
+  {
+    "name": "window-layouts",
+    "created_at": 1731922518,
+    "updated_at": 1794898607,
+    "download_count": 5870
+  },
+  {
+    "name": "kagi-search",
+    "created_at": 1645133252,
+    "updated_at": 1795214238,
+    "download_count": 7898
+  },
+  {
+    "name": "display-modes",
+    "created_at": 1697456711,
+    "updated_at": 1797538410,
+    "download_count": 7782
+  },
+  {
+    "name": "twitter-video-downloader",
+    "created_at": 1695207180,
+    "updated_at": 1796691723,
+    "download_count": 5352
+  },
+  {
+    "name": "obsidian-bookmarks",
+    "created_at": 1653411578,
+    "updated_at": 1794899577,
+    "download_count": 7516
+  },
+  {
+    "name": "life-progress",
+    "created_at": 1650526314,
+    "updated_at": 1797148950,
+    "download_count": 2679
+  },
+  {
+    "name": "library-genesis",
+    "created_at": 1657817563,
+    "updated_at": 1796904824,
+    "download_count": 10744
+  },
+  {
+    "name": "duck-duck-go-search",
+    "created_at": 1681818867,
+    "updated_at": 1794893405,
+    "download_count": 6347
+  },
+  {
+    "name": "epoch-to-timestamp",
+    "created_at": 1676364891,
+    "updated_at": 1794894140,
+    "download_count": 4097
+  },
+  {
+    "name": "cobalt",
+    "created_at": 1691130822,
+    "updated_at": 1794874516,
+    "download_count": 7724
+  },
+  {
+    "name": "cra",
+    "created_at": 1796130143,
+    "updated_at": 1797523533,
+    "download_count": 49
+  },
+  {
+    "name": "finder-file-actions",
+    "created_at": 1743586572,
+    "updated_at": 1794895694,
+    "download_count": 3680
+  },
+  {
+    "name": "hidemyemail",
+    "created_at": 1734386272,
+    "updated_at": 1795230048,
+    "download_count": 5040
+  },
+  {
+    "name": "webpage-to-markdown",
+    "created_at": 1731494690,
+    "updated_at": 1794896726,
+    "download_count": 6516
+  },
+  {
+    "name": "change-scroll-direction",
+    "created_at": 1637695991,
+    "updated_at": 1795200752,
+    "download_count": 3646
+  },
+  {
+    "name": "dig",
+    "created_at": 1652070524,
+    "updated_at": 1797524672,
+    "download_count": 5022
+  },
+  {
+    "name": "polished",
+    "created_at": 1640189208,
+    "updated_at": 1794898210,
+    "download_count": 5899
+  },
+  {
+    "name": "simple-icons",
+    "created_at": 1708413938,
+    "updated_at": 1794905895,
+    "download_count": 5262
+  },
+  {
+    "name": "drafts",
+    "created_at": 1654841203,
+    "updated_at": 1797524693,
+    "download_count": 8826
+  },
+  {
+    "name": "firecrawl",
+    "created_at": 1740500002,
+    "updated_at": 1795612725,
+    "download_count": 6061
+  },
+  {
+    "name": "renaming",
+    "created_at": 1709279785,
+    "updated_at": 1794974084,
+    "download_count": 7667
+  },
+  {
+    "name": "converter",
+    "created_at": 1652253545,
+    "updated_at": 1795203465,
+    "download_count": 5356
+  },
+  {
+    "name": "fuzzy-file-search",
+    "created_at": 1757931379,
+    "updated_at": 1795210590,
+    "download_count": 3545
+  },
+  {
+    "name": "karakeep",
+    "created_at": 1725264249,
+    "updated_at": 1797228033,
+    "download_count": 3026
+  },
+  {
+    "name": "sesh",
+    "created_at": 1706019424,
+    "updated_at": 1797528187,
+    "download_count": 3445
+  },
+  {
+    "name": "microsoft-onedrive",
+    "created_at": 1768372642,
+    "updated_at": 1794893999,
+    "download_count": 2629
+  },
+  {
+    "name": "floaty",
+    "created_at": 1770206629,
+    "updated_at": 1795208943,
+    "download_count": 1887
+  },
+  {
+    "name": "ip-tools",
+    "created_at": 1698146317,
+    "updated_at": 1794902073,
+    "download_count": 4774
+  },
+  {
+    "name": "protection-icon-hider",
+    "created_at": 1797566703,
+    "updated_at": 1797566703,
+    "download_count": 27
+  },
+  {
+    "name": "ilovepdf",
+    "created_at": 1714986989,
+    "updated_at": 1795213040,
+    "download_count": 3572
+  },
+  {
+    "name": "xkcd",
+    "created_at": 1634654186,
+    "updated_at": 1797525750,
+    "download_count": 5400
+  },
+  {
+    "name": "pin",
+    "created_at": 1769404729,
+    "updated_at": 1794897047,
+    "download_count": 1603
+  },
+  {
+    "name": "dock-tinker",
+    "created_at": 1653465297,
+    "updated_at": 1795205997,
+    "download_count": 7623
+  },
+  {
+    "name": "raytyping",
+    "created_at": 1704199970,
+    "updated_at": 1794894652,
+    "download_count": 5307
+  },
+  {
+    "name": "comet",
+    "created_at": 1755845760,
+    "updated_at": 1797523518,
+    "download_count": 5506
+  },
+  {
+    "name": "lark",
+    "created_at": 1634809795,
+    "updated_at": 1797524761,
+    "download_count": 3688
+  },
+  {
+    "name": "raycast-zoxide",
+    "created_at": 1746785983,
+    "updated_at": 1794894516,
+    "download_count": 3360
+  },
+  {
+    "name": "github-trending",
+    "created_at": 1678180229,
+    "updated_at": 1794895597,
+    "download_count": 4102
+  },
+  {
+    "name": "code",
+    "created_at": 1741884582,
+    "updated_at": 1795202673,
+    "download_count": 5393
+  },
+  {
+    "name": "urban-dictionary",
+    "created_at": 1663700800,
+    "updated_at": 1794894671,
+    "download_count": 6214
+  },
+  {
+    "name": "tw-colorpicker",
+    "created_at": 1650861452,
+    "updated_at": 1794901035,
+    "download_count": 4992
+  },
+  {
+    "name": "gitmoji",
+    "created_at": 1634662004,
+    "updated_at": 1795211381,
+    "download_count": 6123
+  },
+  {
+    "name": "ffmpeg",
+    "created_at": 1694093231,
+    "updated_at": 1797329299,
+    "download_count": 4154
+  },
+  {
+    "name": "wechat",
+    "created_at": 1673945753,
+    "updated_at": 1794896785,
+    "download_count": 7639
+  },
+  {
+    "name": "google-trends",
+    "created_at": 1637600580,
+    "updated_at": 1795211857,
+    "download_count": 6100
+  },
+  {
+    "name": "material-icons",
+    "created_at": 1650630320,
+    "updated_at": 1796904864,
+    "download_count": 6062
+  },
+  {
+    "name": "prompt-builder",
+    "created_at": 1762421571,
+    "updated_at": 1794900180,
+    "download_count": 3425
+  },
+  {
+    "name": "pick-your-wallpaper",
+    "created_at": 1684500068,
+    "updated_at": 1795712653,
+    "download_count": 2027
+  },
+  {
+    "name": "idonthavespotify",
+    "created_at": 1680256640,
+    "updated_at": 1795229368,
+    "download_count": 5837
+  },
+  {
+    "name": "one-time-password",
+    "created_at": 1684744553,
+    "updated_at": 1794900197,
+    "download_count": 2804
+  },
+  {
+    "name": "snake",
+    "created_at": 1636533553,
+    "updated_at": 1797528220,
+    "download_count": 10053
+  },
+  {
+    "name": "cursor-directory",
+    "created_at": 1725976925,
+    "updated_at": 1795204159,
+    "download_count": 10918
+  },
+  {
+    "name": "pokedex",
+    "created_at": 1645133226,
+    "updated_at": 1796982430,
+    "download_count": 3458
+  },
+  {
+    "name": "producthunt",
+    "created_at": 1634492533,
+    "updated_at": 1794900107,
+    "download_count": 8298
+  },
+  {
+    "name": "beeper",
+    "created_at": 1776085945,
+    "updated_at": 1796092795,
+    "download_count": 1534
+  },
+  {
+    "name": "flighty",
+    "created_at": 1729169695,
+    "updated_at": 1795085156,
+    "download_count": 2426
+  },
+  {
+    "name": "open-path",
+    "created_at": 1652701674,
+    "updated_at": 1794973439,
+    "download_count": 4595
+  },
+  {
+    "name": "browsers-profiles",
+    "created_at": 1655364169,
+    "updated_at": 1797739386,
+    "download_count": 4753
+  },
+  {
+    "name": "localsend",
+    "created_at": 1769247872,
+    "updated_at": 1794898748,
+    "download_count": 2712
+  },
+  {
+    "name": "parcel",
+    "created_at": 1740741410,
+    "updated_at": 1795186754,
+    "download_count": 3708
+  },
+  {
+    "name": "opencode",
+    "created_at": 1790454371,
+    "updated_at": 1794900615,
+    "download_count": 354
+  },
+  {
+    "name": "menubar-calendar",
+    "created_at": 1718831196,
+    "updated_at": 1794903644,
+    "download_count": 6749
+  },
+  {
+    "name": "raycast-ai-custom-providers",
+    "created_at": 1772607684,
+    "updated_at": 1794902506,
+    "download_count": 2732
+  },
+  {
+    "name": "rss-reader",
+    "created_at": 1634830495,
+    "updated_at": 1797245620,
+    "download_count": 5346
+  },
+  {
+    "name": "network-hogs",
+    "created_at": 1793261868,
+    "updated_at": 1797936133,
+    "download_count": 203
+  },
+  {
+    "name": "anytype",
+    "created_at": 1743409085,
+    "updated_at": 1794972593,
+    "download_count": 3942
+  },
+  {
+    "name": "laravel-docs",
+    "created_at": 1642424886,
+    "updated_at": 1794896663,
+    "download_count": 6915
+  },
+  {
+    "name": "dad-jokes",
+    "created_at": 1665901063,
+    "updated_at": 1794877827,
+    "download_count": 5610
+  },
+  {
+    "name": "ping",
+    "created_at": 1692949971,
+    "updated_at": 1797526604,
+    "download_count": 3368
+  },
+  {
+    "name": "clipboard-formatter",
+    "created_at": 1684914826,
+    "updated_at": 1794874058,
+    "download_count": 4576
+  },
+  {
+    "name": "power-management",
+    "created_at": 1708093731,
+    "updated_at": 1796937760,
+    "download_count": 2995
+  },
+  {
+    "name": "simple-reminder",
+    "created_at": 1682570395,
+    "updated_at": 1794905943,
+    "download_count": 6904
+  },
+  {
+    "name": "lemniscate-system-monitor",
+    "created_at": 1767950674,
+    "updated_at": 1797745808,
+    "download_count": 557
+  },
+  {
+    "name": "pods-control",
+    "created_at": 1793990952,
+    "updated_at": 1797224960,
+    "download_count": 104
+  },
+  {
+    "name": "tscli",
+    "created_at": 1797744548,
+    "updated_at": 1797916688,
+    "download_count": 21
+  },
+  {
+    "name": "transform",
+    "created_at": 1664313446,
+    "updated_at": 1794900722,
+    "download_count": 4623
+  },
+  {
+    "name": "tunnelblick",
+    "created_at": 1641999138,
+    "updated_at": 1796527666,
+    "download_count": 4948
+  },
+  {
+    "name": "placeholder",
+    "created_at": 1652292812,
+    "updated_at": 1796904927,
+    "download_count": 6447
+  },
+  {
+    "name": "winget",
+    "created_at": 1775976569,
+    "updated_at": 1797525728,
+    "download_count": 1242
+  },
+  {
+    "name": "postman",
+    "created_at": 1676403006,
+    "updated_at": 1794898519,
+    "download_count": 6569
+  },
+  {
+    "name": "colorslurp",
+    "created_at": 1660983511,
+    "updated_at": 1794876101,
+    "download_count": 7564
+  },
+  {
+    "name": "unroll-prayer-times",
+    "created_at": 1796993899,
+    "updated_at": 1796993899,
+    "download_count": 115
+  },
+  {
+    "name": "stackoverflow",
+    "created_at": 1636533681,
+    "updated_at": 1794894855,
+    "download_count": 7657
+  },
+  {
+    "name": "calendly",
+    "created_at": 1634721653,
+    "updated_at": 1795200353,
+    "download_count": 3898
+  },
+  {
+    "name": "json2ts",
+    "created_at": 1642150989,
+    "updated_at": 1797853240,
+    "download_count": 4919
+  },
+  {
+    "name": "imageoptim",
+    "created_at": 1727155897,
+    "updated_at": 1795213154,
+    "download_count": 3045
+  },
+  {
+    "name": "sleep-timer",
+    "created_at": 1675249783,
+    "updated_at": 1794907073,
+    "download_count": 3230
+  },
+  {
+    "name": "onenote",
+    "created_at": 1676351122,
+    "updated_at": 1794900263,
+    "download_count": 4716
+  },
+  {
+    "name": "uploadthing",
+    "created_at": 1715852064,
+    "updated_at": 1794894560,
+    "download_count": 4036
+  },
+  {
+    "name": "readwise",
+    "created_at": 1649180272,
+    "updated_at": 1794894911,
+    "download_count": 5917
+  },
+  {
+    "name": "muse-ai",
+    "created_at": 1790328304,
+    "updated_at": 1794897536,
+    "download_count": 196
+  },
+  {
+    "name": "the-blue-cloud",
+    "created_at": 1650602882,
+    "updated_at": 1795513385,
+    "download_count": 5677
+  },
+  {
+    "name": "litellm",
+    "created_at": 1787568580,
+    "updated_at": 1797324459,
+    "download_count": 122
+  },
+  {
+    "name": "cal-com-share-meeting-links",
+    "created_at": 1662534736,
+    "updated_at": 1794873201,
+    "download_count": 5777
+  },
+  {
+    "name": "anybox",
+    "created_at": 1652249260,
+    "updated_at": 1795195399,
+    "download_count": 6000
+  },
+  {
+    "name": "cron-description",
+    "created_at": 1666779534,
+    "updated_at": 1795203876,
+    "download_count": 4439
+  },
+  {
+    "name": "chatgpt3-prompt",
+    "created_at": 1675894680,
+    "updated_at": 1795200974,
+    "download_count": 9580
+  },
+  {
+    "name": "append-clipboard",
+    "created_at": 1665490529,
+    "updated_at": 1795195652,
+    "download_count": 3637
+  },
+  {
+    "name": "mullvad",
+    "created_at": 1684928272,
+    "updated_at": 1794897231,
+    "download_count": 2302
+  },
+  {
+    "name": "omnifocus",
+    "created_at": 1735800735,
+    "updated_at": 1796959656,
+    "download_count": 2477
+  },
+  {
+    "name": "tplink-router",
+    "created_at": 1797161527,
+    "updated_at": 1797161528,
+    "download_count": 80
+  },
+  {
+    "name": "any-website-search",
+    "created_at": 1663674883,
+    "updated_at": 1795195385,
+    "download_count": 5960
+  },
+  {
+    "name": "ok-json",
+    "created_at": 1683874910,
+    "updated_at": 1794899950,
+    "download_count": 3560
+  },
+  {
+    "name": "antinote",
+    "created_at": 1743077581,
+    "updated_at": 1794867487,
+    "download_count": 4127
+  },
+  {
+    "name": "wayback-machine",
+    "created_at": 1676039563,
+    "updated_at": 1796905535,
+    "download_count": 4990
+  },
+  {
+    "name": "devonthink",
+    "created_at": 1662443977,
+    "updated_at": 1794890494,
+    "download_count": 5365
+  },
+  {
+    "name": "zipic",
+    "created_at": 1706705479,
+    "updated_at": 1797525779,
+    "download_count": 4361
+  },
+  {
+    "name": "get-ssh-key",
+    "created_at": 1677821914,
+    "updated_at": 1796904558,
+    "download_count": 4449
+  },
+  {
+    "name": "somafm",
+    "created_at": 1751435568,
+    "updated_at": 1797398263,
+    "download_count": 179
+  },
+  {
+    "name": "youtube-companion",
+    "created_at": 1650875607,
+    "updated_at": 1797853264,
+    "download_count": 5837
+  },
+  {
+    "name": "latex-math-symbols",
+    "created_at": 1668492592,
+    "updated_at": 1794896873,
+    "download_count": 5388
+  },
+  {
+    "name": "windows-screenshot",
+    "created_at": 1790829832,
+    "updated_at": 1794899171,
+    "download_count": 233
+  },
+  {
+    "name": "search-hookmark",
+    "created_at": 1684996472,
+    "updated_at": 1794901397,
+    "download_count": 2943
+  },
+  {
+    "name": "video-converter",
+    "created_at": 1747295165,
+    "updated_at": 1794895159,
+    "download_count": 2486
+  },
+  {
+    "name": "large-type",
+    "created_at": 1640163659,
+    "updated_at": 1794973252,
+    "download_count": 4507
+  },
+  {
+    "name": "1-click-confetti",
+    "created_at": 1663698046,
+    "updated_at": 1795194279,
+    "download_count": 6335
+  },
+  {
+    "name": "compress-pdf",
+    "created_at": 1668688326,
+    "updated_at": 1795203302,
+    "download_count": 6894
+  },
+  {
+    "name": "skyfrom",
+    "created_at": 1795078416,
+    "updated_at": 1796991251,
+    "download_count": 131
+  },
+  {
+    "name": "clockify",
+    "created_at": 1635185146,
+    "updated_at": 1794874203,
+    "download_count": 5092
+  },
+  {
+    "name": "bitbucket",
+    "created_at": 1639688627,
+    "updated_at": 1795198861,
+    "download_count": 4493
+  },
+  {
+    "name": "pdf-compression",
+    "created_at": 1752242906,
+    "updated_at": 1795085682,
+    "download_count": 2426
+  },
+  {
+    "name": "prompt-stash",
+    "created_at": 1734474345,
+    "updated_at": 1794900191,
+    "download_count": 4447
+  },
+  {
+    "name": "app-updates",
+    "created_at": 1778063774,
+    "updated_at": 1796982265,
+    "download_count": 976
+  },
+  {
+    "name": "helium",
+    "created_at": 1761826225,
+    "updated_at": 1795007708,
+    "download_count": 2662
+  },
+  {
+    "name": "podcasts",
+    "created_at": 1647332723,
+    "updated_at": 1794898113,
+    "download_count": 6668
+  },
+  {
+    "name": "logseq",
+    "created_at": 1649318191,
+    "updated_at": 1794898845,
+    "download_count": 8787
+  },
+  {
+    "name": "github-gist",
+    "created_at": 1649361618,
+    "updated_at": 1795211241,
+    "download_count": 6383
+  },
+  {
+    "name": "powertoys-tool-runner",
+    "created_at": 1767946105,
+    "updated_at": 1794898564,
+    "download_count": 2334
+  },
+  {
+    "name": "spaces",
+    "created_at": 1655814360,
+    "updated_at": 1794894388,
+    "download_count": 6184
+  },
+  {
+    "name": "exa-search",
+    "created_at": 1740563331,
+    "updated_at": 1797524739,
+    "download_count": 5438
+  },
+  {
+    "name": "slackmojis",
+    "created_at": 1725358661,
+    "updated_at": 1794907060,
+    "download_count": 1766
+  },
+  {
+    "name": "n8n",
+    "created_at": 1655876544,
+    "updated_at": 1797526439,
+    "download_count": 3011
+  },
+  {
+    "name": "setapp",
+    "created_at": 1688480449,
+    "updated_at": 1794901982,
+    "download_count": 5097
+  },
+  {
+    "name": "monobank",
+    "created_at": 1692774675,
+    "updated_at": 1796919604,
+    "download_count": 263
+  },
+  {
+    "name": "naver-search",
+    "created_at": 1678876664,
+    "updated_at": 1796967053,
+    "download_count": 2764
+  },
+  {
+    "name": "orbstack",
+    "created_at": 1771833438,
+    "updated_at": 1794900939,
+    "download_count": 953
+  },
+  {
+    "name": "eagle",
+    "created_at": 1651553200,
+    "updated_at": 1797524712,
+    "download_count": 3136
+  },
+  {
+    "name": "open-link-in-specific-browser",
+    "created_at": 1646951403,
+    "updated_at": 1794900463,
+    "download_count": 6083
+  },
+  {
+    "name": "cmux",
+    "created_at": 1775825028,
+    "updated_at": 1797523509,
+    "download_count": 1302
+  },
+  {
+    "name": "bartender",
+    "created_at": 1742892861,
+    "updated_at": 1794869674,
+    "download_count": 4915
+  },
+  {
+    "name": "pulse",
+    "created_at": 1794404429,
+    "updated_at": 1797528106,
+    "download_count": 162
+  },
+  {
+    "name": "bambu-lab",
+    "created_at": 1771923859,
+    "updated_at": 1797426458,
+    "download_count": 315
+  },
+  {
+    "name": "world-clock",
+    "created_at": 1688967611,
+    "updated_at": 1794899335,
+    "download_count": 3518
+  },
+  {
+    "name": "stickies",
+    "created_at": 1719229953,
+    "updated_at": 1794895040,
+    "download_count": 4061
+  },
+  {
+    "name": "doutu",
+    "created_at": 1663251913,
+    "updated_at": 1797524689,
+    "download_count": 3683
+  },
+  {
+    "name": "paste-to-markdown",
+    "created_at": 1752592655,
+    "updated_at": 1794894463,
+    "download_count": 2293
+  },
+  {
+    "name": "covert-color",
+    "created_at": 1709023006,
+    "updated_at": 1795203707,
+    "download_count": 2777
+  },
+  {
+    "name": "markdown-converter",
+    "created_at": 1772171420,
+    "updated_at": 1794901091,
+    "download_count": 1223
+  },
+  {
+    "name": "gcp-search",
+    "created_at": 1644316876,
+    "updated_at": 1795211713,
+    "download_count": 2919
+  },
+  {
+    "name": "elgato-key-light",
+    "created_at": 1639380517,
+    "updated_at": 1794893779,
+    "download_count": 3686
+  },
+  {
+    "name": "superhuman",
+    "created_at": 1745963077,
+    "updated_at": 1794896101,
+    "download_count": 2859
+  },
+  {
+    "name": "try-museum",
+    "created_at": 1790884760,
+    "updated_at": 1796991256,
+    "download_count": 107
+  },
+  {
+    "name": "tempmail",
+    "created_at": 1682842220,
+    "updated_at": 1794898405,
+    "download_count": 3317
+  },
+  {
+    "name": "elevenlabs-tts",
+    "created_at": 1736671532,
+    "updated_at": 1795206839,
+    "download_count": 2837
+  },
+  {
+    "name": "search-justwatch",
+    "created_at": 1649183878,
+    "updated_at": 1796904812,
+    "download_count": 4752
+  },
+  {
+    "name": "network-diagnostics",
+    "created_at": 1666852770,
+    "updated_at": 1796318798,
+    "download_count": 4442
+  },
+  {
+    "name": "music-link-converter",
+    "created_at": 1707463818,
+    "updated_at": 1794897583,
+    "download_count": 3274
+  },
+  {
+    "name": "window-sizer",
+    "created_at": 1745561654,
+    "updated_at": 1794899114,
+    "download_count": 2462
+  },
+  {
+    "name": "glyph-search",
+    "created_at": 1679999348,
+    "updated_at": 1794896011,
+    "download_count": 3096
+  },
+  {
+    "name": "t3-chat",
+    "created_at": 1740558949,
+    "updated_at": 1794897886,
+    "download_count": 2964
+  },
+  {
+    "name": "myday",
+    "created_at": 1797480770,
+    "updated_at": 1797566981,
+    "download_count": 17
+  },
+  {
+    "name": "opencode-sessions",
+    "created_at": 1771588144,
+    "updated_at": 1794900599,
+    "download_count": 1426
+  },
+  {
+    "name": "prettier",
+    "created_at": 1675413469,
+    "updated_at": 1794899226,
+    "download_count": 4605
+  },
+  {
+    "name": "screen-studio",
+    "created_at": 1684500461,
+    "updated_at": 1794900462,
+    "download_count": 5626
+  },
+  {
+    "name": "dockerhub",
+    "created_at": 1642425335,
+    "updated_at": 1795206032,
+    "download_count": 7139
+  },
+  {
+    "name": "ray-code",
+    "created_at": 1762671667,
+    "updated_at": 1794902448,
+    "download_count": 2356
+  },
+  {
+    "name": "tidal-controller",
+    "created_at": 1724741869,
+    "updated_at": 1794899155,
+    "download_count": 1979
+  },
+  {
+    "name": "bible",
+    "created_at": 1650776095,
+    "updated_at": 1797523426,
+    "download_count": 3420
+  },
+  {
+    "name": "compressx",
+    "created_at": 1702884511,
+    "updated_at": 1796526622,
+    "download_count": 3899
+  },
+  {
+    "name": "open-in-cursor",
+    "created_at": 1725432698,
+    "updated_at": 1794900367,
+    "download_count": 3764
+  },
+  {
+    "name": "anna-s-archive",
+    "created_at": 1722591589,
+    "updated_at": 1795195295,
+    "download_count": 5471
+  },
+  {
+    "name": "nba-game-viewer",
+    "created_at": 1653595270,
+    "updated_at": 1795186701,
+    "download_count": 3416
+  },
+  {
+    "name": "signal",
+    "created_at": 1652155491,
+    "updated_at": 1794904154,
+    "download_count": 3337
+  },
+  {
+    "name": "dia-skills",
+    "created_at": 1754310382,
+    "updated_at": 1795205049,
+    "download_count": 2440
+  },
+  {
+    "name": "laliga",
+    "created_at": 1650443128,
+    "updated_at": 1797007331,
+    "download_count": 798
+  },
+  {
+    "name": "macshot",
+    "created_at": 1782192891,
+    "updated_at": 1794900557,
+    "download_count": 338
+  },
+  {
+    "name": "namespaces",
+    "created_at": 1664279736,
+    "updated_at": 1794897968,
+    "download_count": 4870
+  },
+  {
+    "name": "the-forest-link",
+    "created_at": 1787516216,
+    "updated_at": 1796991253,
+    "download_count": 84
+  },
+  {
+    "name": "mermaid-to-image",
+    "created_at": 1741953807,
+    "updated_at": 1794904492,
+    "download_count": 2687
+  },
+  {
+    "name": "bobcontrol",
+    "created_at": 1667991519,
+    "updated_at": 1797523442,
+    "download_count": 4935
+  },
+  {
+    "name": "easings",
+    "created_at": 1707765021,
+    "updated_at": 1795206687,
+    "download_count": 2069
+  },
+  {
+    "name": "monkeytype",
+    "created_at": 1756115757,
+    "updated_at": 1794894830,
+    "download_count": 1988
+  },
+  {
+    "name": "dict-cc",
+    "created_at": 1650347583,
+    "updated_at": 1795205091,
+    "download_count": 3212
+  },
+  {
+    "name": "get-favicon",
+    "created_at": 1670320920,
+    "updated_at": 1795210831,
+    "download_count": 2151
+  },
+  {
+    "name": "mouse-jiggle",
+    "created_at": 1780086063,
+    "updated_at": 1794896198,
+    "download_count": 575
+  },
+  {
+    "name": "quick-access",
+    "created_at": 1650646508,
+    "updated_at": 1794901583,
+    "download_count": 4959
+  },
+  {
+    "name": "lastpass",
+    "created_at": 1677501029,
+    "updated_at": 1794896824,
+    "download_count": 3239
+  },
+  {
+    "name": "openvpn",
+    "created_at": 1702532458,
+    "updated_at": 1794900803,
+    "download_count": 3386
+  },
+  {
+    "name": "virustotal",
+    "created_at": 1744355171,
+    "updated_at": 1794895309,
+    "download_count": 1839
+  },
+  {
+    "name": "apple-passwords",
+    "created_at": 1778501951,
+    "updated_at": 1778501951,
+    "download_count": 923
+  },
+  {
+    "name": "python",
+    "created_at": 1719462546,
+    "updated_at": 1794901287,
+    "download_count": 4133
+  },
+  {
+    "name": "dashlane",
+    "created_at": 1667222882,
+    "updated_at": 1794877966,
+    "download_count": 2833
+  },
+  {
+    "name": "raycast-notification",
+    "created_at": 1723180698,
+    "updated_at": 1794903618,
+    "download_count": 3418
+  },
+  {
+    "name": "tradingview-controls",
+    "created_at": 1679567585,
+    "updated_at": 1794900621,
+    "download_count": 1753
+  },
+  {
+    "name": "nixpkgs-search",
+    "created_at": 1662460671,
+    "updated_at": 1794901711,
+    "download_count": 3896
+  },
+  {
+    "name": "refresh-wifi",
+    "created_at": 1650087476,
+    "updated_at": 1794895260,
+    "download_count": 4677
+  },
+  {
+    "name": "raydocs",
+    "created_at": 1680238939,
+    "updated_at": 1794894557,
+    "download_count": 3197
+  },
+  {
+    "name": "flaticon",
+    "created_at": 1670924813,
+    "updated_at": 1794895940,
+    "download_count": 3883
+  },
+  {
+    "name": "party-parrot",
+    "created_at": 1634245710,
+    "updated_at": 1794894279,
+    "download_count": 4265
+  },
+  {
+    "name": "gitignore",
+    "created_at": 1646051366,
+    "updated_at": 1794895739,
+    "download_count": 4563
+  },
+  {
+    "name": "laravel-herd",
+    "created_at": 1744180835,
+    "updated_at": 1794896703,
+    "download_count": 1849
+  },
+  {
+    "name": "unifi",
+    "created_at": 1696223334,
+    "updated_at": 1797525684,
+    "download_count": 1456
+  },
+  {
+    "name": "harvest",
+    "created_at": 1639518205,
+    "updated_at": 1795212346,
+    "download_count": 2574
+  },
+  {
+    "name": "color-shades",
+    "created_at": 1689343852,
+    "updated_at": 1794876061,
+    "download_count": 2899
+  },
+  {
+    "name": "hubspot",
+    "created_at": 1670568612,
+    "updated_at": 1796904759,
+    "download_count": 1983
+  },
+  {
+    "name": "heroicons",
+    "created_at": 1661864119,
+    "updated_at": 1796904749,
+    "download_count": 4951
+  },
+  {
+    "name": "auto-quit-app",
+    "created_at": 1670295695,
+    "updated_at": 1797241228,
+    "download_count": 5282
+  },
+  {
+    "name": "svgr",
+    "created_at": 1653118198,
+    "updated_at": 1797528262,
+    "download_count": 3027
+  },
+  {
+    "name": "tmux-sessioner",
+    "created_at": 1683879111,
+    "updated_at": 1797539184,
+    "download_count": 4123
+  },
+  {
+    "name": "trackflight",
+    "created_at": 1675282351,
+    "updated_at": 1794900585,
+    "download_count": 4046
+  },
+  {
+    "name": "noteplan-3",
+    "created_at": 1650626807,
+    "updated_at": 1794899034,
+    "download_count": 3613
+  },
+  {
+    "name": "pins",
+    "created_at": 1665175105,
+    "updated_at": 1797526607,
+    "download_count": 4988
+  },
+  {
+    "name": "dice-and-coin",
+    "created_at": 1673353990,
+    "updated_at": 1795205062,
+    "download_count": 2727
+  },
+  {
+    "name": "jira-search-self-hosted",
+    "created_at": 1650875219,
+    "updated_at": 1794893839,
+    "download_count": 5248
+  },
+  {
+    "name": "genius-lyrics",
+    "created_at": 1715932669,
+    "updated_at": 1795210757,
+    "download_count": 3031
+  },
+  {
+    "name": "typer",
+    "created_at": 1678719773,
+    "updated_at": 1797525676,
+    "download_count": 2580
+  },
+  {
+    "name": "models-dev",
+    "created_at": 1770275110,
+    "updated_at": 1794894603,
+    "download_count": 609
+  },
+  {
+    "name": "coinmarketcap-crypto-price-crawler",
+    "created_at": 1635276152,
+    "updated_at": 1794875036,
+    "download_count": 5943
+  },
+  {
+    "name": "workstream-agent-workspaces",
+    "created_at": 1797302593,
+    "updated_at": 1797302594,
+    "download_count": 16
+  },
+  {
+    "name": "dictionary",
+    "created_at": 1682601399,
+    "updated_at": 1794890622,
+    "download_count": 2643
+  },
+  {
+    "name": "metube",
+    "created_at": 1726219025,
+    "updated_at": 1797524823,
+    "download_count": 3097
+  },
+  {
+    "name": "quick-call",
+    "created_at": 1693316720,
+    "updated_at": 1794901607,
+    "download_count": 6618
+  },
+  {
+    "name": "jira-search",
+    "created_at": 1642150106,
+    "updated_at": 1795213723,
+    "download_count": 8976
+  },
+  {
+    "name": "yabai",
+    "created_at": 1709059127,
+    "updated_at": 1797525753,
+    "download_count": 3221
+  },
+  {
+    "name": "hugeicons-ui",
+    "created_at": 1768879597,
+    "updated_at": 1796920728,
+    "download_count": 340
+  },
+  {
+    "name": "lorem-picsum",
+    "created_at": 1704883953,
+    "updated_at": 1796904839,
+    "download_count": 1953
+  },
+  {
+    "name": "icons8",
+    "created_at": 1658930594,
+    "updated_at": 1795212979,
+    "download_count": 4754
+  },
+  {
+    "name": "claude-sessions",
+    "created_at": 1789124311,
+    "updated_at": 1794972689,
+    "download_count": 228
+  },
+  {
+    "name": "sandglass-simple-timer",
+    "created_at": 1795611532,
+    "updated_at": 1795611533,
+    "download_count": 70
+  },
+  {
+    "name": "disk-usage",
+    "created_at": 1765281402,
+    "updated_at": 1795205217,
+    "download_count": 1452
+  },
+  {
+    "name": "reflect",
+    "created_at": 1675919719,
+    "updated_at": 1794895236,
+    "download_count": 2425
+  },
+  {
+    "name": "karabiner-profile-switcher",
+    "created_at": 1646322629,
+    "updated_at": 1796314382,
+    "download_count": 1935
+  },
+  {
+    "name": "grok-ai",
+    "created_at": 1747045007,
+    "updated_at": 1795186583,
+    "download_count": 3088
+  },
+  {
+    "name": "llm-stats",
+    "created_at": 1768465818,
+    "updated_at": 1794898569,
+    "download_count": 1594
+  },
+  {
+    "name": "blip-raycast",
+    "created_at": 1776078962,
+    "updated_at": 1795239285,
+    "download_count": 597
+  },
+  {
+    "name": "background-sounds",
+    "created_at": 1713819505,
+    "updated_at": 1794869505,
+    "download_count": 3098
+  },
+  {
+    "name": "finderutils",
+    "created_at": 1699884284,
+    "updated_at": 1794895703,
+    "download_count": 4419
+  },
+  {
+    "name": "memory",
+    "created_at": 1741884663,
+    "updated_at": 1794901980,
+    "download_count": 4675
+  },
+  {
+    "name": "openrouter-model-search",
+    "created_at": 1750253336,
+    "updated_at": 1794900702,
+    "download_count": 2064
+  },
+  {
+    "name": "opportunity-radar",
+    "created_at": 1797737608,
+    "updated_at": 1797841768,
+    "download_count": 14
+  },
+  {
+    "name": "miro",
+    "created_at": 1668179112,
+    "updated_at": 1797524827,
+    "download_count": 3644
+  },
+  {
+    "name": "raycast-language-tool",
+    "created_at": 1765776496,
+    "updated_at": 1795214737,
+    "download_count": 1430
+  },
+  {
+    "name": "transmit",
+    "created_at": 1652852196,
+    "updated_at": 1794900774,
+    "download_count": 2551
+  },
+  {
+    "name": "diskutil-mac",
+    "created_at": 1740736736,
+    "updated_at": 1794891443,
+    "download_count": 1484
+  },
+  {
+    "name": "move-cursor-next-display",
+    "created_at": 1781791402,
+    "updated_at": 1794897092,
+    "download_count": 316
+  },
+  {
+    "name": "memorable-generate-password",
+    "created_at": 1685094675,
+    "updated_at": 1794901962,
+    "download_count": 1827
+  },
+  {
+    "name": "texts",
+    "created_at": 1692094039,
+    "updated_at": 1797525625,
+    "download_count": 3346
+  },
+  {
+    "name": "statglass-system-monitor",
+    "created_at": 1797738083,
+    "updated_at": 1797738083,
+    "download_count": 13
+  },
+  {
+    "name": "zlib-search",
+    "created_at": 1789073713,
+    "updated_at": 1796580658,
+    "download_count": 265
+  },
+  {
+    "name": "app-folders",
+    "created_at": 1795149606,
+    "updated_at": 1796201901,
+    "download_count": 79
+  },
+  {
+    "name": "aside",
+    "created_at": 1787127321,
+    "updated_at": 1797523404,
+    "download_count": 250
+  },
+  {
+    "name": "toggle-fn",
+    "created_at": 1724560971,
+    "updated_at": 1794899776,
+    "download_count": 2062
+  },
+  {
+    "name": "bettertouchtool",
+    "created_at": 1677705451,
+    "updated_at": 1795198704,
+    "download_count": 4501
+  },
+  {
+    "name": "clipboard-type",
+    "created_at": 1765863680,
+    "updated_at": 1795202335,
+    "download_count": 957
+  },
+  {
+    "name": "react-docs",
+    "created_at": 1672992219,
+    "updated_at": 1794894745,
+    "download_count": 3077
+  },
+  {
+    "name": "node-js-evaluate",
+    "created_at": 1646659451,
+    "updated_at": 1794898856,
+    "download_count": 3008
+  },
+  {
+    "name": "lm-studio",
+    "created_at": 1788187545,
+    "updated_at": 1794898606,
+    "download_count": 347
+  },
+  {
+    "name": "markdown-to-plain-text",
+    "created_at": 1682327091,
+    "updated_at": 1794901268,
+    "download_count": 2735
+  },
+  {
+    "name": "search-github-stars",
+    "created_at": 1636651464,
+    "updated_at": 1796130928,
+    "download_count": 4402
+  },
+  {
+    "name": "brave-search",
+    "created_at": 1672901402,
+    "updated_at": 1794872533,
+    "download_count": 4496
+  },
+  {
+    "name": "open-in-sublime-text",
+    "created_at": 1704890667,
+    "updated_at": 1794900400,
+    "download_count": 2453
+  },
+  {
+    "name": "excalidraw",
+    "created_at": 1681293059,
+    "updated_at": 1794894412,
+    "download_count": 1930
+  },
+  {
+    "name": "bintools",
+    "created_at": 1687433493,
+    "updated_at": 1794870837,
+    "download_count": 2464
+  },
+  {
+    "name": "magpie-quota-widget",
+    "created_at": 1796921045,
+    "updated_at": 1796921046,
+    "download_count": 75
+  },
+  {
+    "name": "brim",
+    "created_at": 1797480905,
+    "updated_at": 1797533485,
+    "download_count": 15
+  },
+  {
+    "name": "scheduler",
+    "created_at": 1755846051,
+    "updated_at": 1794899692,
+    "download_count": 2446
+  },
+  {
+    "name": "raycast-new-instance",
+    "created_at": 1752594614,
+    "updated_at": 1794903603,
+    "download_count": 1624
+  },
+  {
+    "name": "paperless-ngx",
+    "created_at": 1684849106,
+    "updated_at": 1794894158,
+    "download_count": 1206
+  },
+  {
+    "name": "netease-music",
+    "created_at": 1650362386,
+    "updated_at": 1794972738,
+    "download_count": 2534
+  },
+  {
+    "name": "betteraudio",
+    "created_at": 1779368694,
+    "updated_at": 1794870648,
+    "download_count": 624
+  },
+  {
+    "name": "tower",
+    "created_at": 1634581768,
+    "updated_at": 1797525652,
+    "download_count": 2815
+  },
+  {
+    "name": "desktoprenamer",
+    "created_at": 1772800935,
+    "updated_at": 1794878748,
+    "download_count": 333
+  },
+  {
+    "name": "capture-fullpage-of-website",
+    "created_at": 1655302978,
+    "updated_at": 1796904460,
+    "download_count": 5180
+  },
+  {
+    "name": "web-audit",
+    "created_at": 1677821404,
+    "updated_at": 1794896516,
+    "download_count": 2680
+  },
+  {
+    "name": "phone",
+    "created_at": 1789115917,
+    "updated_at": 1797526592,
+    "download_count": 176
+  },
+  {
+    "name": "work-time-countdown",
+    "created_at": 1668551943,
+    "updated_at": 1794899560,
+    "download_count": 3182
+  },
+  {
+    "name": "brand-fetch",
+    "created_at": 1713429886,
+    "updated_at": 1794872497,
+    "download_count": 1323
+  },
+  {
+    "name": "letterboxd",
+    "created_at": 1707207530,
+    "updated_at": 1794897247,
+    "download_count": 1992
+  },
+  {
+    "name": "git",
+    "created_at": 1763018968,
+    "updated_at": 1797524816,
+    "download_count": 1578
+  },
+  {
+    "name": "proton-mail",
+    "created_at": 1769185713,
+    "updated_at": 1794900295,
+    "download_count": 1154
+  },
+  {
+    "name": "howlongtobeat",
+    "created_at": 1650453710,
+    "updated_at": 1797597264,
+    "download_count": 2748
+  },
+  {
+    "name": "search-browser",
+    "created_at": 1796214447,
+    "updated_at": 1796902775,
+    "download_count": 75
+  },
+  {
+    "name": "sportssync",
+    "created_at": 1739451963,
+    "updated_at": 1789932991,
+    "download_count": 1803
+  },
+  {
+    "name": "kagi-news",
+    "created_at": 1761834771,
+    "updated_at": 1797245754,
+    "download_count": 769
+  },
+  {
+    "name": "obs-control",
+    "created_at": 1655902163,
+    "updated_at": 1796904899,
+    "download_count": 2352
+  },
+  {
+    "name": "chinese-character",
+    "created_at": 1655707376,
+    "updated_at": 1794872312,
+    "download_count": 2656
+  },
+  {
+    "name": "image-wallet",
+    "created_at": 1684827078,
+    "updated_at": 1795213131,
+    "download_count": 1863
+  },
+  {
+    "name": "github-for-enterprise",
+    "created_at": 1636533842,
+    "updated_at": 1796130847,
+    "download_count": 4693
+  },
+  {
+    "name": "imgur",
+    "created_at": 1674645323,
+    "updated_at": 1797524678,
+    "download_count": 1920
+  },
+  {
+    "name": "quick-search",
+    "created_at": 1640336278,
+    "updated_at": 1794901769,
+    "download_count": 6336
+  },
+  {
+    "name": "mirror-displays",
+    "created_at": 1737025745,
+    "updated_at": 1794894352,
+    "download_count": 1861
+  },
+  {
+    "name": "close-apps",
+    "created_at": 1736242282,
+    "updated_at": 1796633459,
+    "download_count": 2069
+  },
+  {
+    "name": "css-gg",
+    "created_at": 1637573403,
+    "updated_at": 1797524629,
+    "download_count": 3734
+  },
+  {
+    "name": "fan-control",
+    "created_at": 1787814785,
+    "updated_at": 1797398537,
+    "download_count": 236
+  },
+  {
+    "name": "upcoming-holidays",
+    "created_at": 1654324096,
+    "updated_at": 1794894473,
+    "download_count": 2191
+  },
+  {
+    "name": "pip",
+    "created_at": 1718790746,
+    "updated_at": 1797526610,
+    "download_count": 2659
+  },
+  {
+    "name": "sourcegraph",
+    "created_at": 1642713107,
+    "updated_at": 1797961505,
+    "download_count": 2857
+  },
+  {
+    "name": "arxiv",
+    "created_at": 1685526561,
+    "updated_at": 1797523398,
+    "download_count": 2031
+  },
+  {
+    "name": "quick-open-project",
+    "created_at": 1634238537,
+    "updated_at": 1794901708,
+    "download_count": 2245
+  },
+  {
+    "name": "groq",
+    "created_at": 1709715035,
+    "updated_at": 1797524857,
+    "download_count": 3640
+  },
+  {
+    "name": "microsoft-azure",
+    "created_at": 1672918508,
+    "updated_at": 1794893959,
+    "download_count": 2989
+  },
+  {
+    "name": "sharex",
+    "created_at": 1769094363,
+    "updated_at": 1794902172,
+    "download_count": 853
+  },
+  {
+    "name": "open-camera-menu-bar",
+    "created_at": 1701320171,
+    "updated_at": 1794900296,
+    "download_count": 2077
+  },
+  {
+    "name": "zoom-meeting-control",
+    "created_at": 1698146753,
+    "updated_at": 1794900627,
+    "download_count": 3378
+  },
+  {
+    "name": "google-contacts",
+    "created_at": 1775189219,
+    "updated_at": 1796201834,
+    "download_count": 638
+  },
+  {
+    "name": "dev-cache-cleaner",
+    "created_at": 1778573644,
+    "updated_at": 1796999709,
+    "download_count": 371
+  },
+  {
+    "name": "doppler-share-secrets",
+    "created_at": 1633969426,
+    "updated_at": 1794893025,
+    "download_count": 2104
+  },
+  {
+    "name": "evernote",
+    "created_at": 1730372465,
+    "updated_at": 1795207185,
+    "download_count": 1384
+  },
+  {
+    "name": "pexels",
+    "created_at": 1651294300,
+    "updated_at": 1794896774,
+    "download_count": 3212
+  },
+  {
+    "name": "klack",
+    "created_at": 1715686020,
+    "updated_at": 1797524745,
+    "download_count": 3325
+  },
+  {
+    "name": "music-recognition",
+    "created_at": 1773073655,
+    "updated_at": 1794897615,
+    "download_count": 693
+  },
+  {
+    "name": "ip-finder",
+    "created_at": 1758184759,
+    "updated_at": 1795213486,
+    "download_count": 1823
+  },
+  {
+    "name": "is-agentic",
+    "created_at": 1787516386,
+    "updated_at": 1797936128,
+    "download_count": 128
+  },
+  {
+    "name": "hide-files",
+    "created_at": 1652707248,
+    "updated_at": 1795212589,
+    "download_count": 2864
+  },
+  {
+    "name": "node-version-manager",
+    "created_at": 1705050355,
+    "updated_at": 1794898881,
+    "download_count": 2004
+  },
+  {
+    "name": "coingecko",
+    "created_at": 1640105963,
+    "updated_at": 1795203008,
+    "download_count": 3008
+  },
+  {
+    "name": "research",
+    "created_at": 1741884812,
+    "updated_at": 1794878365,
+    "download_count": 4159
+  },
+  {
+    "name": "goodreads",
+    "created_at": 1691038511,
+    "updated_at": 1795211595,
+    "download_count": 2370
+  },
+  {
+    "name": "apple-books",
+    "created_at": 1681893293,
+    "updated_at": 1794867733,
+    "download_count": 4511
+  },
+  {
+    "name": "docsearch",
+    "created_at": 1659429017,
+    "updated_at": 1796872697,
+    "download_count": 2243
+  },
+  {
+    "name": "sql-format",
+    "created_at": 1724829571,
+    "updated_at": 1794894773,
+    "download_count": 1255
+  },
+  {
+    "name": "another-boring-piece",
+    "created_at": 1769458197,
+    "updated_at": 1794867448,
+    "download_count": 483
+  },
+  {
+    "name": "text-decorator",
+    "created_at": 1655876037,
+    "updated_at": 1794898642,
+    "download_count": 4028
+  },
+  {
+    "name": "linux-command",
+    "created_at": 1647011062,
+    "updated_at": 1794898428,
+    "download_count": 4389
+  },
+  {
+    "name": "exif",
+    "created_at": 1702293323,
+    "updated_at": 1797524742,
+    "download_count": 1568
+  },
+  {
+    "name": "lyrics",
+    "created_at": 1672991820,
+    "updated_at": 1794899630,
+    "download_count": 3269
+  },
+  {
+    "name": "network-drive",
+    "created_at": 1718186677,
+    "updated_at": 1797538562,
+    "download_count": 1699
+  },
+  {
+    "name": "yogurt",
+    "created_at": 1796693591,
+    "updated_at": 1796693592,
+    "download_count": 22
+  },
+  {
+    "name": "proxmox",
+    "created_at": 1707216142,
+    "updated_at": 1796904945,
+    "download_count": 1477
+  },
+  {
+    "name": "nextjs-docs",
+    "created_at": 1650615836,
+    "updated_at": 1794898569,
+    "download_count": 3310
+  },
+  {
+    "name": "restart-system-processes",
+    "created_at": 1723797577,
+    "updated_at": 1794895659,
+    "download_count": 3334
+  },
+  {
+    "name": "font-search",
+    "created_at": 1728448804,
+    "updated_at": 1795209150,
+    "download_count": 2354
+  },
+  {
+    "name": "plex",
+    "created_at": 1718831466,
+    "updated_at": 1797526623,
+    "download_count": 2460
+  },
+  {
+    "name": "govee",
+    "created_at": 1714020780,
+    "updated_at": 1797524843,
+    "download_count": 765
+  },
+  {
+    "name": "react-icons",
+    "created_at": 1672920472,
+    "updated_at": 1794894756,
+    "download_count": 1751
+  },
+  {
+    "name": "jellyfin",
+    "created_at": 1690797143,
+    "updated_at": 1794973200,
+    "download_count": 967
+  },
+  {
+    "name": "popcorn",
+    "created_at": 1750142649,
+    "updated_at": 1794898291,
+    "download_count": 1593
+  },
+  {
+    "name": "music-assistant-controls",
+    "created_at": 1756882351,
+    "updated_at": 1794973361,
+    "download_count": 518
+  },
+  {
+    "name": "read-ai",
+    "created_at": 1706168249,
+    "updated_at": 1794894782,
+    "download_count": 3296
+  },
+  {
+    "name": "palette-colors",
+    "created_at": 1665558080,
+    "updated_at": 1794894042,
+    "download_count": 2648
+  },
+  {
+    "name": "regex-repl",
+    "created_at": 1667981818,
+    "updated_at": 1794895288,
+    "download_count": 2274
+  },
+  {
+    "name": "ai-humanizer",
+    "created_at": 1706787833,
+    "updated_at": 1795194890,
+    "download_count": 1734
+  },
+  {
+    "name": "silent-mention",
+    "created_at": 1675337975,
+    "updated_at": 1794904168,
+    "download_count": 2210
+  },
+  {
+    "name": "timezone-buddy",
+    "created_at": 1716787015,
+    "updated_at": 1796708120,
+    "download_count": 2900
+  },
+  {
+    "name": "hotkeys-map",
+    "created_at": 1796310678,
+    "updated_at": 1797401406,
+    "download_count": 98
+  },
+  {
+    "name": "close-finder",
+    "created_at": 1704379835,
+    "updated_at": 1794874270,
+    "download_count": 2896
+  },
+  {
+    "name": "developer-excuse",
+    "created_at": 1694696625,
+    "updated_at": 1795204975,
+    "download_count": 2294
+  },
+  {
+    "name": "dashlane-vault",
+    "created_at": 1699852178,
+    "updated_at": 1794877956,
+    "download_count": 1820
+  },
+  {
+    "name": "phosphor-icons",
+    "created_at": 1708985999,
+    "updated_at": 1794896865,
+    "download_count": 1805
+  },
+  {
+    "name": "advanced-replace",
+    "created_at": 1736663906,
+    "updated_at": 1794866619,
+    "download_count": 842
+  },
+  {
+    "name": "market-clock",
+    "created_at": 1797736007,
+    "updated_at": 1797865150,
+    "download_count": 12
+  },
+  {
+    "name": "osint-web-check",
+    "created_at": 1705054380,
+    "updated_at": 1794901047,
+    "download_count": 1043
+  },
+  {
+    "name": "hex",
+    "created_at": 1795569796,
+    "updated_at": 1797524652,
+    "download_count": 62
+  },
+  {
+    "name": "fabric",
+    "created_at": 1742914752,
+    "updated_at": 1795207402,
+    "download_count": 2438
+  },
+  {
+    "name": "netlify",
+    "created_at": 1640278236,
+    "updated_at": 1797274606,
+    "download_count": 2843
+  },
+  {
+    "name": "twitch",
+    "created_at": 1641855756,
+    "updated_at": 1794901124,
+    "download_count": 2996
+  },
+  {
+    "name": "archiver",
+    "created_at": 1669212424,
+    "updated_at": 1795197016,
+    "download_count": 3414
+  },
+  {
+    "name": "secret-browser-commands",
+    "created_at": 1748257557,
+    "updated_at": 1794901578,
+    "download_count": 1272
+  },
+  {
+    "name": "wifi-share",
+    "created_at": 1698664104,
+    "updated_at": 1794897956,
+    "download_count": 1765
+  },
+  {
+    "name": "fork-repositories",
+    "created_at": 1642153057,
+    "updated_at": 1794896410,
+    "download_count": 2420
+  },
+  {
+    "name": "stirling-pdf",
+    "created_at": 1796640705,
+    "updated_at": 1796640706,
+    "download_count": 22
+  },
+  {
+    "name": "lookaway",
+    "created_at": 1745516627,
+    "updated_at": 1796732613,
+    "download_count": 1270
+  },
+  {
+    "name": "proton-authenticator",
+    "created_at": 1754908343,
+    "updated_at": 1794900279,
+    "download_count": 1222
+  },
+  {
+    "name": "keyraycast",
+    "created_at": 1778474725,
+    "updated_at": 1794895358,
+    "download_count": 394
+  },
+  {
+    "name": "supermemory",
+    "created_at": 1759397515,
+    "updated_at": 1794896112,
+    "download_count": 1649
+  },
+  {
+    "name": "raycast-airtable-extension",
+    "created_at": 1668663220,
+    "updated_at": 1795195029,
+    "download_count": 2901
+  },
+  {
+    "name": "bundesliga",
+    "created_at": 1650443159,
+    "updated_at": 1796979432,
+    "download_count": 429
+  },
+  {
+    "name": "image-base64",
+    "created_at": 1732133562,
+    "updated_at": 1795213051,
+    "download_count": 1233
+  },
+  {
+    "name": "cursor",
+    "created_at": 1724836284,
+    "updated_at": 1796641699,
+    "download_count": 1878
+  },
+  {
+    "name": "dev-servers",
+    "created_at": 1779221480,
+    "updated_at": 1794890329,
+    "download_count": 323
+  },
+  {
+    "name": "omni-cast",
+    "created_at": 1790675709,
+    "updated_at": 1794900089,
+    "download_count": 93
+  },
+  {
+    "name": "file-info",
+    "created_at": 1761595099,
+    "updated_at": 1795208580,
+    "download_count": 887
+  },
+  {
+    "name": "knowyourmeme",
+    "created_at": 1761852691,
+    "updated_at": 1795214551,
+    "download_count": 936
+  },
+  {
+    "name": "time-converter",
+    "created_at": 1737318270,
+    "updated_at": 1794899265,
+    "download_count": 1397
+  },
+  {
+    "name": "google-calendar-quickadd",
+    "created_at": 1757932703,
+    "updated_at": 1795211640,
+    "download_count": 1312
+  },
+  {
+    "name": "php-monitor",
+    "created_at": 1645688114,
+    "updated_at": 1797526594,
+    "download_count": 1694
+  },
+  {
+    "name": "default-web-browser-manager",
+    "created_at": 1765233358,
+    "updated_at": 1795204732,
+    "download_count": 1004
+  },
+  {
+    "name": "cling",
+    "created_at": 1779087046,
+    "updated_at": 1797523499,
+    "download_count": 652
+  },
+  {
+    "name": "launch-agents",
+    "created_at": 1723795227,
+    "updated_at": 1794757535,
+    "download_count": 1566
+  },
+  {
+    "name": "chess-com",
+    "created_at": 1654676473,
+    "updated_at": 1794872256,
+    "download_count": 1390
+  },
+  {
+    "name": "graphcalc",
+    "created_at": 1717587980,
+    "updated_at": 1795212047,
+    "download_count": 1428
+  },
+  {
+    "name": "nextcloud",
+    "created_at": 1648220168,
+    "updated_at": 1794898543,
+    "download_count": 1598
+  },
+  {
+    "name": "ram-prices",
+    "created_at": 1775054392,
+    "updated_at": 1796959104,
+    "download_count": 187
+  },
+  {
+    "name": "better-uptime",
+    "created_at": 1655467350,
+    "updated_at": 1797025082,
+    "download_count": 850
+  },
+  {
+    "name": "obs-clippings",
+    "created_at": 1687496377,
+    "updated_at": 1794899534,
+    "download_count": 3278
+  },
+  {
+    "name": "leetcode",
+    "created_at": 1674819534,
+    "updated_at": 1794921489,
+    "download_count": 1605
+  },
+  {
+    "name": "just-focus",
+    "created_at": 1659597415,
+    "updated_at": 1795214129,
+    "download_count": 1671
+  },
+  {
+    "name": "windows-terminal",
+    "created_at": 1765783444,
+    "updated_at": 1794899183,
+    "download_count": 2035
+  },
+  {
+    "name": "soundboard",
+    "created_at": 1668459900,
+    "updated_at": 1796633880,
+    "download_count": 1640
+  },
+  {
+    "name": "znotch",
+    "created_at": 1675369219,
+    "updated_at": 1794900529,
+    "download_count": 2710
+  },
+  {
+    "name": "discord-timestamps",
+    "created_at": 1676624393,
+    "updated_at": 1794891394,
+    "download_count": 1924
+  },
+  {
+    "name": "eudic",
+    "created_at": 1720515934,
+    "updated_at": 1797524736,
+    "download_count": 1097
+  },
+  {
+    "name": "apple-devices",
+    "created_at": 1685699059,
+    "updated_at": 1794867762,
+    "download_count": 3353
+  },
+  {
+    "name": "px-to-rem-converter",
+    "created_at": 1650916685,
+    "updated_at": 1794901261,
+    "download_count": 1709
+  },
+  {
+    "name": "raycast-focus-stats",
+    "created_at": 1754457729,
+    "updated_at": 1794902621,
+    "download_count": 1172
+  },
+  {
+    "name": "raycast-weekly-newsletter",
+    "created_at": 1768825670,
+    "updated_at": 1797734223,
+    "download_count": 371
+  },
+  {
+    "name": "toggle-grayscale",
+    "created_at": 1733914840,
+    "updated_at": 1794899788,
+    "download_count": 1194
+  },
+  {
+    "name": "clash",
+    "created_at": 1640863554,
+    "updated_at": 1797523495,
+    "download_count": 3136
+  },
+  {
+    "name": "custom-folder",
+    "created_at": 1722939452,
+    "updated_at": 1795204189,
+    "download_count": 3328
+  },
+  {
+    "name": "tmux-cheatsheet",
+    "created_at": 1740486531,
+    "updated_at": 1794899660,
+    "download_count": 2721
+  },
+  {
+    "name": "bmrks",
+    "created_at": 1708614080,
+    "updated_at": 1797523437,
+    "download_count": 2018
+  },
+  {
+    "name": "display-input-switcher",
+    "created_at": 1775837059,
+    "updated_at": 1794891486,
+    "download_count": 332
+  },
+  {
+    "name": "tmdb",
+    "created_at": 1658922630,
+    "updated_at": 1797525649,
+    "download_count": 3528
+  },
+  {
+    "name": "open-graph",
+    "created_at": 1699851275,
+    "updated_at": 1796904908,
+    "download_count": 1023
+  },
+  {
+    "name": "transmission",
+    "created_at": 1635246979,
+    "updated_at": 1796905516,
+    "download_count": 3648
+  },
+  {
+    "name": "github-review-requests",
+    "created_at": 1649359944,
+    "updated_at": 1794895530,
+    "download_count": 2314
+  },
+  {
+    "name": "claude-code-config-switcher",
+    "created_at": 1770206754,
+    "updated_at": 1794872685,
+    "download_count": 807
+  },
+  {
+    "name": "parse",
+    "created_at": 1768564641,
+    "updated_at": 1797526569,
+    "download_count": 1495
+  },
+  {
+    "name": "battery-menubar",
+    "created_at": 1695205048,
+    "updated_at": 1794870068,
+    "download_count": 2333
+  },
+  {
+    "name": "codexbar",
+    "created_at": 1794882864,
+    "updated_at": 1794882865,
+    "download_count": 39
+  },
+  {
+    "name": "consoledev",
+    "created_at": 1634641839,
+    "updated_at": 1794876404,
+    "download_count": 3126
+  },
+  {
+    "name": "raycast-manual",
+    "created_at": 1779349811,
+    "updated_at": 1794902757,
+    "download_count": 348
+  },
+  {
+    "name": "mymind",
+    "created_at": 1742191728,
+    "updated_at": 1797186904,
+    "download_count": 1826
+  },
+  {
+    "name": "fmhy-search",
+    "created_at": 1785261679,
+    "updated_at": 1794896119,
+    "download_count": 458
+  },
+  {
+    "name": "camera-barcode-scanner",
+    "created_at": 1794890017,
+    "updated_at": 1794922203,
+    "download_count": 43
+  },
+  {
+    "name": "resend",
+    "created_at": 1687954738,
+    "updated_at": 1796922345,
+    "download_count": 1450
+  },
+  {
+    "name": "wordreference",
+    "created_at": 1694436589,
+    "updated_at": 1796526365,
+    "download_count": 1474
+  },
+  {
+    "name": "raycast-tapo-smart-devices",
+    "created_at": 1653546990,
+    "updated_at": 1796930134,
+    "download_count": 550
+  },
+  {
+    "name": "vim-leader-key",
+    "created_at": 1770467649,
+    "updated_at": 1794895250,
+    "download_count": 922
+  },
+  {
+    "name": "say-no-to-notch",
+    "created_at": 1724827076,
+    "updated_at": 1794898875,
+    "download_count": 1126
+  },
+  {
+    "name": "bluesky",
+    "created_at": 1682424327,
+    "updated_at": 1795199754,
+    "download_count": 2622
+  },
+  {
+    "name": "adb",
+    "created_at": 1686212582,
+    "updated_at": 1797523351,
+    "download_count": 1359
+  },
+  {
+    "name": "monday-com",
+    "created_at": 1646165910,
+    "updated_at": 1795568746,
+    "download_count": 2030
+  },
+  {
+    "name": "simple-draw",
+    "created_at": 1781170168,
+    "updated_at": 1794905191,
+    "download_count": 198
+  },
+  {
+    "name": "hexlify",
+    "created_at": 1640863825,
+    "updated_at": 1794898798,
+    "download_count": 1611
+  },
+  {
+    "name": "youversion-suggest",
+    "created_at": 1664281865,
+    "updated_at": 1794900207,
+    "download_count": 1423
+  },
+  {
+    "name": "memos",
+    "created_at": 1676554557,
+    "updated_at": 1797524820,
+    "download_count": 1724
+  },
+  {
+    "name": "custom-ai-chat",
+    "created_at": 1796137835,
+    "updated_at": 1797936858,
+    "download_count": 35
+  },
+  {
+    "name": "duckduckgo-image-search",
+    "created_at": 1754291635,
+    "updated_at": 1794893439,
+    "download_count": 839
+  },
+  {
+    "name": "tana",
+    "created_at": 1669351481,
+    "updated_at": 1797528275,
+    "download_count": 3931
+  },
+  {
+    "name": "swift-salamander",
+    "created_at": 1790370375,
+    "updated_at": 1794897107,
+    "download_count": 59
+  },
+  {
+    "name": "lancetta",
+    "created_at": 1796272127,
+    "updated_at": 1796981673,
+    "download_count": 58
+  },
+  {
+    "name": "laravel-livewire",
+    "created_at": 1642075515,
+    "updated_at": 1794973244,
+    "download_count": 1593
+  },
+  {
+    "name": "ado-search",
+    "created_at": 1712826099,
+    "updated_at": 1796262119,
+    "download_count": 946
+  },
+  {
+    "name": "writersbrew",
+    "created_at": 1673514370,
+    "updated_at": 1794899687,
+    "download_count": 2507
+  },
+  {
+    "name": "proxyman",
+    "created_at": 1729757035,
+    "updated_at": 1794900380,
+    "download_count": 2291
+  },
+  {
+    "name": "jenkins",
+    "created_at": 1663263816,
+    "updated_at": 1794902437,
+    "download_count": 1018
+  },
+  {
+    "name": "sequoia-tiling",
+    "created_at": 1751000418,
+    "updated_at": 1794901877,
+    "download_count": 1267
+  },
+  {
+    "name": "agent-client-protocol",
+    "created_at": 1762174525,
+    "updated_at": 1795185423,
+    "download_count": 670
+  },
+  {
+    "name": "hazeover",
+    "created_at": 1638690839,
+    "updated_at": 1794898188,
+    "download_count": 3248
+  },
+  {
+    "name": "keysi",
+    "created_at": 1797428141,
+    "updated_at": 1797524734,
+    "download_count": 10
+  },
+  {
+    "name": "palette-picker",
+    "created_at": 1676264481,
+    "updated_at": 1794894054,
+    "download_count": 1713
+  },
+  {
+    "name": "snapzy",
+    "created_at": 1784713822,
+    "updated_at": 1794907432,
+    "download_count": 374
+  },
+  {
+    "name": "pipe-commands",
+    "created_at": 1646052790,
+    "updated_at": 1794897182,
+    "download_count": 2629
+  },
+  {
+    "name": "app-icon-generator",
+    "created_at": 1722515645,
+    "updated_at": 1795195497,
+    "download_count": 2202
+  },
+  {
+    "name": "wakatime",
+    "created_at": 1651690415,
+    "updated_at": 1796982421,
+    "download_count": 1331
+  },
+  {
+    "name": "midjourney",
+    "created_at": 1697189052,
+    "updated_at": 1794894116,
+    "download_count": 3511
+  },
+  {
+    "name": "cratecast",
+    "created_at": 1634892182,
+    "updated_at": 1794877078,
+    "download_count": 2560
+  },
+  {
+    "name": "firefox-tabs",
+    "created_at": 1776862616,
+    "updated_at": 1795208818,
+    "download_count": 203
+  },
+  {
+    "name": "xecutor",
+    "created_at": 1664304152,
+    "updated_at": 1794974869,
+    "download_count": 2572
+  },
+  {
+    "name": "parallels-virtual-machines",
+    "created_at": 1663699481,
+    "updated_at": 1794894221,
+    "download_count": 4192
+  },
+  {
+    "name": "fullscreentext",
+    "created_at": 1743568800,
+    "updated_at": 1795210547,
+    "download_count": 1112
+  },
+  {
+    "name": "typefully",
+    "created_at": 1655813136,
+    "updated_at": 1797324978,
+    "download_count": 2144
+  },
+  {
+    "name": "dynamic-font-size",
+    "created_at": 1699345465,
+    "updated_at": 1795206640,
+    "download_count": 1227
+  },
+  {
+    "name": "claude-artifacts",
+    "created_at": 1785146508,
+    "updated_at": 1794872660,
+    "download_count": 247
+  },
+  {
+    "name": "carbon-code-screenshot-for-raycast",
+    "created_at": 1672783654,
+    "updated_at": 1794972639,
+    "download_count": 2585
+  },
+  {
+    "name": "omnivore",
+    "created_at": 1701948791,
+    "updated_at": 1794900128,
+    "download_count": 1574
+  },
+  {
+    "name": "betterzip",
+    "created_at": 1655708634,
+    "updated_at": 1794870714,
+    "download_count": 1270
+  },
+  {
+    "name": "portcheck",
+    "created_at": 1797316381,
+    "updated_at": 1797316382,
+    "download_count": 10
+  },
+  {
+    "name": "raycast-port",
+    "created_at": 1733693990,
+    "updated_at": 1794903719,
+    "download_count": 1156
+  },
+  {
+    "name": "alacritty",
+    "created_at": 1689856543,
+    "updated_at": 1794867076,
+    "download_count": 1857
+  },
+  {
+    "name": "just-delete-me",
+    "created_at": 1678185476,
+    "updated_at": 1795214116,
+    "download_count": 1390
+  },
+  {
+    "name": "terminaldotshop",
+    "created_at": 1742929645,
+    "updated_at": 1794898512,
+    "download_count": 1458
+  },
+  {
+    "name": "badges",
+    "created_at": 1714983355,
+    "updated_at": 1794869533,
+    "download_count": 811
+  },
+  {
+    "name": "clipboard-sequential-paste",
+    "created_at": 1749790885,
+    "updated_at": 1795202319,
+    "download_count": 1497
+  },
+  {
+    "name": "tl-dr-ai-summary-tool",
+    "created_at": 1706529967,
+    "updated_at": 1794899599,
+    "download_count": 1669
+  },
+  {
+    "name": "simple-dictionary",
+    "created_at": 1758018490,
+    "updated_at": 1794904246,
+    "download_count": 2248
+  },
+  {
+    "name": "code-stash",
+    "created_at": 1654863078,
+    "updated_at": 1794874688,
+    "download_count": 2365
+  },
+  {
+    "name": "hammerspoon",
+    "created_at": 1747809263,
+    "updated_at": 1795212273,
+    "download_count": 1165
+  },
+  {
+    "name": "spotifast",
+    "created_at": 1790791891,
+    "updated_at": 1794894710,
+    "download_count": 67
+  },
+  {
+    "name": "android",
+    "created_at": 1661759781,
+    "updated_at": 1795195258,
+    "download_count": 1605
+  },
+  {
+    "name": "chinese-lunar-calendar",
+    "created_at": 1791869884,
+    "updated_at": 1797530685,
+    "download_count": 20
+  },
+  {
+    "name": "ulysses",
+    "created_at": 1642753671,
+    "updated_at": 1794894214,
+    "download_count": 2043
+  },
+  {
+    "name": "esv-bible",
+    "created_at": 1675284608,
+    "updated_at": 1795207078,
+    "download_count": 559
+  },
+  {
+    "name": "grammari-x",
+    "created_at": 1693991674,
+    "updated_at": 1797140857,
+    "download_count": 1647
+  },
+  {
+    "name": "raycast-monkeytype-theme",
+    "created_at": 1718795027,
+    "updated_at": 1794902783,
+    "download_count": 1006
+  },
+  {
+    "name": "week-number",
+    "created_at": 1718188573,
+    "updated_at": 1794896796,
+    "download_count": 1188
+  },
+  {
+    "name": "dock-launcher",
+    "created_at": 1797565566,
+    "updated_at": 1797565567,
+    "download_count": 9
+  },
+  {
+    "name": "remove-background---replicate-api",
+    "created_at": 1766129292,
+    "updated_at": 1794895419,
+    "download_count": 1111
+  },
+  {
+    "name": "time-until-i-do",
+    "created_at": 1678909839,
+    "updated_at": 1794899347,
+    "download_count": 1695
+  },
+  {
+    "name": "email-verifier",
+    "created_at": 1671688627,
+    "updated_at": 1795206902,
+    "download_count": 1085
+  },
+  {
+    "name": "dock",
+    "created_at": 1650300396,
+    "updated_at": 1797524680,
+    "download_count": 2279
+  },
+  {
+    "name": "apple-tv-remote",
+    "created_at": 1782933812,
+    "updated_at": 1795153588,
+    "download_count": 283
+  },
+  {
+    "name": "ableton-live",
+    "created_at": 1678799651,
+    "updated_at": 1794866447,
+    "download_count": 1358
+  },
+  {
+    "name": "raycast-datadog",
+    "created_at": 1642713204,
+    "updated_at": 1796616425,
+    "download_count": 1752
+  },
+  {
+    "name": "pocket",
+    "created_at": 1646231386,
+    "updated_at": 1794898062,
+    "download_count": 3982
+  },
+  {
+    "name": "moodist",
+    "created_at": 1775650764,
+    "updated_at": 1797526416,
+    "download_count": 213
+  },
+  {
+    "name": "domainr",
+    "created_at": 1635446920,
+    "updated_at": 1795206212,
+    "download_count": 2302
+  },
+  {
+    "name": "linguee",
+    "created_at": 1637139748,
+    "updated_at": 1794898262,
+    "download_count": 2141
+  },
+  {
+    "name": "create-link",
+    "created_at": 1743408649,
+    "updated_at": 1795203803,
+    "download_count": 934
+  },
+  {
+    "name": "markdown-this",
+    "created_at": 1654800907,
+    "updated_at": 1794901238,
+    "download_count": 1897
+  },
+  {
+    "name": "cheatsheets-remastered",
+    "created_at": 1756212189,
+    "updated_at": 1794872170,
+    "download_count": 1503
+  },
+  {
+    "name": "jisho",
+    "created_at": 1642150355,
+    "updated_at": 1797524700,
+    "download_count": 1572
+  },
+  {
+    "name": "espanso",
+    "created_at": 1683793954,
+    "updated_at": 1794894177,
+    "download_count": 1788
+  },
+  {
+    "name": "litterbox",
+    "created_at": 1774264915,
+    "updated_at": 1797936131,
+    "download_count": 78
+  },
+  {
+    "name": "semantic-scholar",
+    "created_at": 1646233459,
+    "updated_at": 1794901674,
+    "download_count": 1390
+  },
+  {
+    "name": "time",
+    "created_at": 1707907528,
+    "updated_at": 1797525640,
+    "download_count": 688
+  },
+  {
+    "name": "sun-moon-times",
+    "created_at": 1681813229,
+    "updated_at": 1794896013,
+    "download_count": 1112
+  },
+  {
+    "name": "time-machine",
+    "created_at": 1721204746,
+    "updated_at": 1794899301,
+    "download_count": 2658
+  },
+  {
+    "name": "unigetui",
+    "created_at": 1797302696,
+    "updated_at": 1797302697,
+    "download_count": 13
+  },
+  {
+    "name": "sip",
+    "created_at": 1655206908,
+    "updated_at": 1797528198,
+    "download_count": 3301
+  },
+  {
+    "name": "super-lig",
+    "created_at": 1797245170,
+    "updated_at": 1797245171,
+    "download_count": 14
+  },
+  {
+    "name": "super-productivity",
+    "created_at": 1785819966,
+    "updated_at": 1794896090,
+    "download_count": 242
+  },
+  {
+    "name": "pieces-raycast",
+    "created_at": 1723109737,
+    "updated_at": 1794897026,
+    "download_count": 1989
+  },
+  {
+    "name": "zero-wire",
+    "created_at": 1793863630,
+    "updated_at": 1796991263,
+    "download_count": 35
+  },
+  {
+    "name": "yubikey-code",
+    "created_at": 1668752660,
+    "updated_at": 1794900225,
+    "download_count": 1273
+  },
+  {
+    "name": "passphrase-generator",
+    "created_at": 1657865744,
+    "updated_at": 1794894326,
+    "download_count": 1734
+  },
+  {
+    "name": "bing-search",
+    "created_at": 1680252457,
+    "updated_at": 1796008631,
+    "download_count": 2861
+  },
+  {
+    "name": "openclaw",
+    "created_at": 1771850153,
+    "updated_at": 1795596178,
+    "download_count": 1527
+  },
+  {
+    "name": "search-regexp",
+    "created_at": 1671046835,
+    "updated_at": 1794901488,
+    "download_count": 2793
+  },
+  {
+    "name": "team-time",
+    "created_at": 1742195448,
+    "updated_at": 1794898259,
+    "download_count": 1981
+  },
+  {
+    "name": "bunch",
+    "created_at": 1655277919,
+    "updated_at": 1797523468,
+    "download_count": 1771
+  },
+  {
+    "name": "douban",
+    "created_at": 1681901497,
+    "updated_at": 1797524686,
+    "download_count": 1637
+  },
+  {
+    "name": "instant-domain-search",
+    "created_at": 1760011495,
+    "updated_at": 1795213396,
+    "download_count": 1095
+  },
+  {
+    "name": "qbitorrent",
+    "created_at": 1655465573,
+    "updated_at": 1794901309,
+    "download_count": 3257
+  },
+  {
+    "name": "timeout-screen-breaks",
+    "created_at": 1797533237,
+    "updated_at": 1797610546,
+    "download_count": 8
+  },
+  {
+    "name": "folder-organizer",
+    "created_at": 1759386071,
+    "updated_at": 1795209112,
+    "download_count": 1002
+  },
+  {
+    "name": "cidr",
+    "created_at": 1685966654,
+    "updated_at": 1797523489,
+    "download_count": 889
+  },
+  {
+    "name": "busycal",
+    "created_at": 1780548446,
+    "updated_at": 1794873129,
+    "download_count": 278
+  },
+  {
+    "name": "multilinks",
+    "created_at": 1654976739,
+    "updated_at": 1794897353,
+    "download_count": 2284
+  },
+  {
+    "name": "stripe",
+    "created_at": 1647267113,
+    "updated_at": 1794895851,
+    "download_count": 1544
+  },
+  {
+    "name": "chatgpt-atlas",
+    "created_at": 1761152763,
+    "updated_at": 1795200907,
+    "download_count": 2426
+  },
+  {
+    "name": "raynab",
+    "created_at": 1646662585,
+    "updated_at": 1794894614,
+    "download_count": 1618
+  },
+  {
+    "name": "single-focus",
+    "created_at": 1702375354,
+    "updated_at": 1794906742,
+    "download_count": 1369
+  },
+  {
+    "name": "remember-the-date",
+    "created_at": 1650299909,
+    "updated_at": 1794895354,
+    "download_count": 1599
+  },
+  {
+    "name": "math-functions",
+    "created_at": 1767794372,
+    "updated_at": 1794901418,
+    "download_count": 623
+  },
+  {
+    "name": "kubernetes-docs",
+    "created_at": 1647297550,
+    "updated_at": 1795214635,
+    "download_count": 2195
+  },
+  {
+    "name": "gmail-accounts",
+    "created_at": 1741768966,
+    "updated_at": 1794896021,
+    "download_count": 2133
+  },
+  {
+    "name": "simulator-manager",
+    "created_at": 1742018204,
+    "updated_at": 1794906050,
+    "download_count": 1359
+  },
+  {
+    "name": "ngrok",
+    "created_at": 1694712837,
+    "updated_at": 1797526455,
+    "download_count": 1260
+  },
+  {
+    "name": "sidecar-connect",
+    "created_at": 1778475044,
+    "updated_at": 1794903347,
+    "download_count": 354
+  },
+  {
+    "name": "code-review-emojis",
+    "created_at": 1684483826,
+    "updated_at": 1794874613,
+    "download_count": 1293
+  },
+  {
+    "name": "office2pdf",
+    "created_at": 1675796680,
+    "updated_at": 1794899866,
+    "download_count": 1401
+  },
+  {
+    "name": "codesnap",
+    "created_at": 1663880009,
+    "updated_at": 1794874795,
+    "download_count": 2001
+  },
+  {
+    "name": "hue-palette",
+    "created_at": 1729575027,
+    "updated_at": 1795212860,
+    "download_count": 768
+  },
+  {
+    "name": "bing-wallpaper",
+    "created_at": 1650468120,
+    "updated_at": 1795198801,
+    "download_count": 2320
+  },
+  {
+    "name": "nowplaying-cli",
+    "created_at": 1718113488,
+    "updated_at": 1794899214,
+    "download_count": 709
+  },
+  {
+    "name": "google-advanced-search",
+    "created_at": 1714127106,
+    "updated_at": 1795512074,
+    "download_count": 2152
+  },
+  {
+    "name": "stoicquotes",
+    "created_at": 1674718112,
+    "updated_at": 1794895095,
+    "download_count": 1562
+  },
+  {
+    "name": "launchpad-plus",
+    "created_at": 1764064699,
+    "updated_at": 1795214959,
+    "download_count": 1018
+  },
+  {
+    "name": "url-unshortener",
+    "created_at": 1701788527,
+    "updated_at": 1794894736,
+    "download_count": 1783
+  },
+  {
+    "name": "lastfm",
+    "created_at": 1642425039,
+    "updated_at": 1795214883,
+    "download_count": 2227
+  },
+  {
+    "name": "usb-c-inspector",
+    "created_at": 1787661296,
+    "updated_at": 1796212232,
+    "download_count": 277
+  },
+  {
+    "name": "quick-airdrop",
+    "created_at": 1780981876,
+    "updated_at": 1794901597,
+    "download_count": 420
+  },
+  {
+    "name": "screen-draw",
+    "created_at": 1792677670,
+    "updated_at": 1794900411,
+    "download_count": 72
+  },
+  {
+    "name": "universal-commands",
+    "created_at": 1721907210,
+    "updated_at": 1794894342,
+    "download_count": 1438
+  },
+  {
+    "name": "slugify",
+    "created_at": 1674134860,
+    "updated_at": 1794907156,
+    "download_count": 1450
+  },
+  {
+    "name": "roam-research",
+    "created_at": 1676896237,
+    "updated_at": 1794896741,
+    "download_count": 1287
+  },
+  {
+    "name": "sync-folders",
+    "created_at": 1731396316,
+    "updated_at": 1796999777,
+    "download_count": 953
+  },
+  {
+    "name": "terminal-commands",
+    "created_at": 1792607112,
+    "updated_at": 1794898480,
+    "download_count": 65
+  },
+  {
+    "name": "app-keeper-manager",
+    "created_at": 1712749739,
+    "updated_at": 1795195510,
+    "download_count": 1717
+  },
+  {
+    "name": "sidecar-display",
+    "created_at": 1787456500,
+    "updated_at": 1794904115,
+    "download_count": 189
+  },
+  {
+    "name": "tailwind-size-conversion",
+    "created_at": 1687531817,
+    "updated_at": 1794901275,
+    "download_count": 1807
+  },
+  {
+    "name": "youtube-thumbnail",
+    "created_at": 1727247593,
+    "updated_at": 1794900178,
+    "download_count": 1297
+  },
+  {
+    "name": "codex-claude-cli",
+    "created_at": 1784198748,
+    "updated_at": 1794874815,
+    "download_count": 224
+  },
+  {
+    "name": "website-blocker",
+    "created_at": 1707317328,
+    "updated_at": 1794896740,
+    "download_count": 834
+  },
+  {
+    "name": "clean-text",
+    "created_at": 1760005579,
+    "updated_at": 1795202268,
+    "download_count": 1007
+  },
+  {
+    "name": "quick-accent",
+    "created_at": 1797533565,
+    "updated_at": 1797533566,
+    "download_count": 7
+  },
+  {
+    "name": "remember-this",
+    "created_at": 1688120392,
+    "updated_at": 1794895368,
+    "download_count": 2008
+  },
+  {
+    "name": "kubectx",
+    "created_at": 1642281610,
+    "updated_at": 1794896392,
+    "download_count": 1758
+  },
+  {
+    "name": "quickadd",
+    "created_at": 1791866676,
+    "updated_at": 1794901821,
+    "download_count": 151
+  },
+  {
+    "name": "sidecar",
+    "created_at": 1751002079,
+    "updated_at": 1794904131,
+    "download_count": 1606
+  },
+  {
+    "name": "adhan-time",
+    "created_at": 1665583647,
+    "updated_at": 1795194660,
+    "download_count": 1298
+  },
+  {
+    "name": "apple-passwords",
+    "created_at": 1787333252,
+    "updated_at": 1794867794,
+    "download_count": 255
+  },
+  {
+    "name": "dns-lookup",
+    "created_at": 1771276597,
+    "updated_at": 1794892162,
+    "download_count": 485
+  },
+  {
+    "name": "omlx",
+    "created_at": 1791180174,
+    "updated_at": 1797526518,
+    "download_count": 96
+  },
+  {
+    "name": "colorify",
+    "created_at": 1689681883,
+    "updated_at": 1794876088,
+    "download_count": 2628
+  },
+  {
+    "name": "threads",
+    "created_at": 1724222282,
+    "updated_at": 1794899071,
+    "download_count": 1009
+  },
+  {
+    "name": "simulator-control",
+    "created_at": 1672743764,
+    "updated_at": 1794904199,
+    "download_count": 1739
+  },
+  {
+    "name": "app-hopper-window-and-tab-switcher",
+    "created_at": 1795439142,
+    "updated_at": 1797876652,
+    "download_count": 34
+  },
+  {
+    "name": "iconpark",
+    "created_at": 1655983565,
+    "updated_at": 1796904783,
+    "download_count": 2392
+  },
+  {
+    "name": "endel",
+    "created_at": 1756103373,
+    "updated_at": 1797524724,
+    "download_count": 759
+  },
+  {
+    "name": "day-one",
+    "created_at": 1700539450,
+    "updated_at": 1795701076,
+    "download_count": 1444
+  },
+  {
+    "name": "maven-central-repository",
+    "created_at": 1652090147,
+    "updated_at": 1794901562,
+    "download_count": 1376
+  },
+  {
+    "name": "mxr",
+    "created_at": 1797312265,
+    "updated_at": 1797919299,
+    "download_count": 13
+  },
+  {
+    "name": "obsidian-link-opener",
+    "created_at": 1756113984,
+    "updated_at": 1795186730,
+    "download_count": 648
+  },
+  {
+    "name": "netnewswire",
+    "created_at": 1762495900,
+    "updated_at": 1794898341,
+    "download_count": 204
+  },
+  {
+    "name": "one-time-secret",
+    "created_at": 1687783672,
+    "updated_at": 1794900211,
+    "download_count": 779
+  },
+  {
+    "name": "workouts",
+    "created_at": 1714136529,
+    "updated_at": 1794899590,
+    "download_count": 2266
+  },
+  {
+    "name": "git-assistant",
+    "created_at": 1740142745,
+    "updated_at": 1795210919,
+    "download_count": 2348
+  },
+  {
+    "name": "guitar-chords",
+    "created_at": 1662024324,
+    "updated_at": 1794897793,
+    "download_count": 1761
+  },
+  {
+    "name": "php-docs",
+    "created_at": 1662451232,
+    "updated_at": 1794896895,
+    "download_count": 2329
+  },
+  {
+    "name": "simpletexocr",
+    "created_at": 1698057173,
+    "updated_at": 1794905999,
+    "download_count": 1769
+  },
+  {
+    "name": "quarantine-manager",
+    "created_at": 1773306882,
+    "updated_at": 1794901511,
+    "download_count": 273
+  },
+  {
+    "name": "yoink",
+    "created_at": 1719394248,
+    "updated_at": 1797525769,
+    "download_count": 1384
+  },
+  {
+    "name": "search-joplin-notes",
+    "created_at": 1696924297,
+    "updated_at": 1794901410,
+    "download_count": 921
+  },
+  {
+    "name": "workflowy-inbox",
+    "created_at": 1709707057,
+    "updated_at": 1794909018,
+    "download_count": 802
+  },
+  {
+    "name": "repository-manager",
+    "created_at": 1708009708,
+    "updated_at": 1796633573,
+    "download_count": 1199
+  },
+  {
+    "name": "squeeze",
+    "created_at": 1751866359,
+    "updated_at": 1794894793,
+    "download_count": 984
+  },
+  {
+    "name": "menu-bar-icon-search",
+    "created_at": 1791186849,
+    "updated_at": 1794902837,
+    "download_count": 87
+  },
+  {
+    "name": "noun-project",
+    "created_at": 1727865157,
+    "updated_at": 1794973430,
+    "download_count": 1513
+  },
+  {
+    "name": "screen-sharing-recents",
+    "created_at": 1672901337,
+    "updated_at": 1794900449,
+    "download_count": 1641
+  },
+  {
+    "name": "coinpaprika",
+    "created_at": 1652299681,
+    "updated_at": 1795203024,
+    "download_count": 879
+  },
+  {
+    "name": "short-io",
+    "created_at": 1656509444,
+    "updated_at": 1794902462,
+    "download_count": 1367
+  },
+  {
+    "name": "record-so",
+    "created_at": 1789233617,
+    "updated_at": 1794895082,
+    "download_count": 108
+  },
+  {
+    "name": "battery-optimizer",
+    "created_at": 1717487261,
+    "updated_at": 1795197678,
+    "download_count": 3464
+  },
+  {
+    "name": "raycast-ia-writer",
+    "created_at": 1712650991,
+    "updated_at": 1794902682,
+    "download_count": 988
+  },
+  {
+    "name": "houdahspot-search",
+    "created_at": 1669238224,
+    "updated_at": 1795212759,
+    "download_count": 1970
+  },
+  {
+    "name": "blackr",
+    "created_at": 1781019054,
+    "updated_at": 1795199709,
+    "download_count": 279
+  },
+  {
+    "name": "instapaper",
+    "created_at": 1729586629,
+    "updated_at": 1795213407,
+    "download_count": 731
+  },
+  {
+    "name": "ipapi-is",
+    "created_at": 1700542160,
+    "updated_at": 1795213532,
+    "download_count": 614
+  },
+  {
+    "name": "go-package-search",
+    "created_at": 1650264890,
+    "updated_at": 1795211521,
+    "download_count": 1495
+  },
+  {
+    "name": "cliproxy",
+    "created_at": 1793282860,
+    "updated_at": 1797007931,
+    "download_count": 33
+  },
+  {
+    "name": "ports",
+    "created_at": 1763112973,
+    "updated_at": 1797528088,
+    "download_count": 1413
+  },
+  {
+    "name": "orion",
+    "created_at": 1664193122,
+    "updated_at": 1797526541,
+    "download_count": 3921
+  },
+  {
+    "name": "percentage-calculator",
+    "created_at": 1751975628,
+    "updated_at": 1794896663,
+    "download_count": 992
+  },
+  {
+    "name": "zsh-aliases",
+    "created_at": 1755680488,
+    "updated_at": 1794900724,
+    "download_count": 1399
+  },
+  {
+    "name": "svelte-docs",
+    "created_at": 1704979637,
+    "updated_at": 1794896282,
+    "download_count": 745
+  },
+  {
+    "name": "contexts",
+    "created_at": 1741884570,
+    "updated_at": 1794876453,
+    "download_count": 2254
+  },
+  {
+    "name": "pianoman",
+    "created_at": 1664989097,
+    "updated_at": 1794896956,
+    "download_count": 1423
+  },
+  {
+    "name": "onelook-thesaurus",
+    "created_at": 1721207555,
+    "updated_at": 1794900251,
+    "download_count": 1299
+  },
+  {
+    "name": "browser-ai",
+    "created_at": 1714978806,
+    "updated_at": 1795200099,
+    "download_count": 2362
+  },
+  {
+    "name": "vuejs-documentation",
+    "created_at": 1648219960,
+    "updated_at": 1794896322,
+    "download_count": 2385
+  },
+  {
+    "name": "agent-browser",
+    "created_at": 1788164143,
+    "updated_at": 1794866714,
+    "download_count": 203
+  },
+  {
+    "name": "fx-coding-agent",
+    "created_at": 1787602201,
+    "updated_at": 1797936222,
+    "download_count": 46
+  },
+  {
+    "name": "search-rubygems",
+    "created_at": 1639657904,
+    "updated_at": 1794901523,
+    "download_count": 1029
+  },
+  {
+    "name": "wsl-manager",
+    "created_at": 1771587659,
+    "updated_at": 1794899696,
+    "download_count": 354
+  },
+  {
+    "name": "dub",
+    "created_at": 1700540753,
+    "updated_at": 1797524700,
+    "download_count": 1815
+  },
+  {
+    "name": "markdown-preview",
+    "created_at": 1751436372,
+    "updated_at": 1796691427,
+    "download_count": 920
+  },
+  {
+    "name": "whoop",
+    "created_at": 1701160540,
+    "updated_at": 1797525722,
+    "download_count": 714
+  },
+  {
+    "name": "sonarr",
+    "created_at": 1658235334,
+    "updated_at": 1794907689,
+    "download_count": 1104
+  },
+  {
+    "name": "quick-latex",
+    "created_at": 1687202668,
+    "updated_at": 1794901673,
+    "download_count": 1818
+  },
+  {
+    "name": "random-email",
+    "created_at": 1641850672,
+    "updated_at": 1794902325,
+    "download_count": 1858
+  },
+  {
+    "name": "unix-timestamp-converter",
+    "created_at": 1748581485,
+    "updated_at": 1794894373,
+    "download_count": 1217
+  },
+  {
+    "name": "music-timer",
+    "created_at": 1691394256,
+    "updated_at": 1794897643,
+    "download_count": 1652
+  },
+  {
+    "name": "css-calculations",
+    "created_at": 1655298320,
+    "updated_at": 1794877540,
+    "download_count": 973
+  },
+  {
+    "name": "image-to-ascii",
+    "created_at": 1744189072,
+    "updated_at": 1795213119,
+    "download_count": 1020
+  },
+  {
+    "name": "coolify",
+    "created_at": 1727033301,
+    "updated_at": 1794876674,
+    "download_count": 667
+  },
+  {
+    "name": "kubernetes",
+    "created_at": 1736936857,
+    "updated_at": 1794896441,
+    "download_count": 1276
+  },
+  {
+    "name": "awesome-mac",
+    "created_at": 1742810325,
+    "updated_at": 1795197368,
+    "download_count": 1845
+  },
+  {
+    "name": "hipster-ipsum",
+    "created_at": 1738317564,
+    "updated_at": 1795212657,
+    "download_count": 299
+  },
+  {
+    "name": "fotmob",
+    "created_at": 1697622116,
+    "updated_at": 1796904550,
+    "download_count": 1946
+  },
+  {
+    "name": "punto",
+    "created_at": 1673966595,
+    "updated_at": 1797528108,
+    "download_count": 831
+  },
+  {
+    "name": "pond",
+    "created_at": 1793989633,
+    "updated_at": 1797526637,
+    "download_count": 97
+  },
+  {
+    "name": "zshrc-manager",
+    "created_at": 1762508360,
+    "updated_at": 1795187920,
+    "download_count": 1965
+  },
+  {
+    "name": "raccoon",
+    "created_at": 1793808551,
+    "updated_at": 1795008477,
+    "download_count": 78
+  },
+  {
+    "name": "new-york-times",
+    "created_at": 1663067038,
+    "updated_at": 1794898476,
+    "download_count": 831
+  },
+  {
+    "name": "aspect-raytio",
+    "created_at": 1706166498,
+    "updated_at": 1795197150,
+    "download_count": 1617
+  },
+  {
+    "name": "unitex",
+    "created_at": 1685009013,
+    "updated_at": 1794894331,
+    "download_count": 1262
+  },
+  {
+    "name": "ghq",
+    "created_at": 1708611475,
+    "updated_at": 1797524811,
+    "download_count": 681
+  },
+  {
+    "name": "cloudflare-warp",
+    "created_at": 1702555723,
+    "updated_at": 1795202526,
+    "download_count": 2272
+  },
+  {
+    "name": "pixabay",
+    "created_at": 1667906704,
+    "updated_at": 1796904918,
+    "download_count": 1517
+  },
+  {
+    "name": "dungeons-dragons",
+    "created_at": 1718633561,
+    "updated_at": 1795206587,
+    "download_count": 799
+  },
+  {
+    "name": "claude-usage-tracker",
+    "created_at": 1794901618,
+    "updated_at": 1794901619,
+    "download_count": 24
+  },
+  {
+    "name": "search-router",
+    "created_at": 1741155341,
+    "updated_at": 1794901508,
+    "download_count": 1585
+  },
+  {
+    "name": "guerrilla-mail",
+    "created_at": 1711017571,
+    "updated_at": 1795212160,
+    "download_count": 1113
+  },
+  {
+    "name": "openai-speak",
+    "created_at": 1702541869,
+    "updated_at": 1794900548,
+    "download_count": 1531
+  },
+  {
+    "name": "android-tv-remote",
+    "created_at": 1796534628,
+    "updated_at": 1797245725,
+    "download_count": 20
+  },
+  {
+    "name": "clear-clipboard",
+    "created_at": 1646676716,
+    "updated_at": 1794873931,
+    "download_count": 3864
+  },
+  {
+    "name": "pronounce-the-word",
+    "created_at": 1771412334,
+    "updated_at": 1794900253,
+    "download_count": 380
+  },
+  {
+    "name": "conventional-commits",
+    "created_at": 1693489419,
+    "updated_at": 1794876536,
+    "download_count": 1932
+  },
+  {
+    "name": "kaleidoscope",
+    "created_at": 1704809613,
+    "updated_at": 1794894368,
+    "download_count": 1195
+  },
+  {
+    "name": "random-fart",
+    "created_at": 1716801115,
+    "updated_at": 1794902336,
+    "download_count": 765
+  },
+  {
+    "name": "yab-control",
+    "created_at": 1797005234,
+    "updated_at": 1797005235,
+    "download_count": 15
+  },
+  {
+    "name": "file-organizer",
+    "created_at": 1747126084,
+    "updated_at": 1795208596,
+    "download_count": 1082
+  },
+  {
+    "name": "chatgpt-search",
+    "created_at": 1756102897,
+    "updated_at": 1795200923,
+    "download_count": 1498
+  }
+]
